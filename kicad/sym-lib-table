@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "RK3588J") (type "KiCad") (uri "${KIPRJMOD}/parts/RK3588J/RK3588J.kicad_sym") (options "") (descr ""))
+)
