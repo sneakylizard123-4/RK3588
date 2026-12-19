@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "RK3588") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/RK3588/RK3588.pretty") (options "") (descr ""))
+)
