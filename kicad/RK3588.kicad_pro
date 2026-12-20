@@ -429,7 +429,7 @@
         "uuid": "ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "R1-4,C1-68,#PWR1-102,U1",
     "variants": []
   },
   "sheets": [
@@ -439,7 +439,11 @@
     ],
     [
       "46378957-5552-4f97-8f62-a647154714ed",
-      "RK3588_Power"
+      "RK3588 Power"
+    ],
+    [
+      "289a69cf-e627-4d45-92f9-aae6b63830b2",
+      "RK3588 DDR"
     ]
   ],
   "text_variables": {},
