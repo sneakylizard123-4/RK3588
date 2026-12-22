@@ -429,7 +429,7 @@
         "uuid": "ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
       }
     ],
-    "used_designators": "X1,R1-25,C1-123,#PWR1-188,U1",
+    "used_designators": "X1,R1-31,C1-170,#PWR1-270,U1",
     "variants": []
   },
   "sheets": [
@@ -452,6 +452,22 @@
     [
       "802a61d6-1769-462b-ad4e-52f73c6a4b1b",
       "RK3588 USB3 USB2 Control"
+    ],
+    [
+      "0b676e51-4f95-496d-865d-42dfd8bd8819",
+      "RK3588 HDMI eDP Interface"
+    ],
+    [
+      "8f6885dc-c29d-4186-bca9-c4d7cf5aa2f6",
+      "RK3588 Flash-SD Controller"
+    ],
+    [
+      "bbbdd7aa-95c9-4ed2-84a2-16ffd5e07e64",
+      "RK3588 MIPI Interface"
+    ],
+    [
+      "807bc9e4-e769-4f65-81a4-39b5d4a81675",
+      "RK3588 PCIe30 PCIe20 SATA30"
     ]
   ],
   "text_variables": {},
