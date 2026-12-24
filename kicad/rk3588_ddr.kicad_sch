@@ -28062,7 +28062,7 @@
 		)
 		(uuid "014686eb-879d-4a91-9236-cb2f6f8e1d94")
 	)
-	(label "DDR_CH0_LP4/4X_CKE1/LP5_CS1_B"
+	(label "DDR_CH0_LP4/4X_CKE1/LP5_CS1_A"
 		(at 50.8 154.94 0)
 		(effects
 			(font
@@ -29472,7 +29472,7 @@
 		)
 		(uuid "dd341174-7f07-49f4-ad71-aeb31924556c")
 	)
-	(label "DDR_CH0_LP4/4X_CKE0/LP5_CS0_B"
+	(label "DDR_CH0_LP4/4X_CKE0/LP5_CS0_A"
 		(at 50.8 152.4 0)
 		(effects
 			(font
@@ -29623,7 +29623,7 @@
 		)
 		(uuid "0181140f-0d0b-48b7-84c4-5749c3e3b341")
 	)
-	(hierarchical_label "DDR_CH1_D_LP4_CS"
+	(hierarchical_label "{DDR_CH1_D_LP4_CS}"
 		(shape output)
 		(at 462.28 157.48 0)
 		(effects
@@ -29634,7 +29634,7 @@
 		)
 		(uuid "0d09aba9-ac24-4d02-bfd5-76bcead275d6")
 	)
-	(hierarchical_label "DDR_CH0_A_A"
+	(hierarchical_label "{DDR_CH0_A_A}"
 		(shape bidirectional)
 		(at 58.42 121.92 180)
 		(effects
@@ -29645,7 +29645,7 @@
 		)
 		(uuid "0ebbb2dd-faf0-486e-a93a-7e6596192f5a")
 	)
-	(hierarchical_label "DDR_CH0_A_DQS"
+	(hierarchical_label "{DDR_CH0_A_DQS}"
 		(shape bidirectional)
 		(at 58.42 96.52 180)
 		(effects
@@ -29656,7 +29656,7 @@
 		)
 		(uuid "16b9f93d-47b2-4735-b266-97c715df995f")
 	)
-	(hierarchical_label "DDR_CH0_A_CK"
+	(hierarchical_label "{DDR_CH0_A_CK}"
 		(shape output)
 		(at 58.42 142.24 180)
 		(effects
@@ -29667,7 +29667,7 @@
 		)
 		(uuid "1b8fe704-09ac-48f0-bf1a-2e470a29755e")
 	)
-	(hierarchical_label "DDR_CH1_C_LP4_CS"
+	(hierarchical_label "{DDR_CH1_C_LP4_CS}"
 		(shape output)
 		(at 299.72 157.48 180)
 		(effects
@@ -29678,7 +29678,7 @@
 		)
 		(uuid "1d19f822-3390-4a0f-96a4-f5690393bdb0")
 	)
-	(hierarchical_label "DDR_CH1_D_DQS"
+	(hierarchical_label "{DDR_CH1_D_DQS}"
 		(shape bidirectional)
 		(at 449.58 96.52 0)
 		(effects
@@ -29700,7 +29700,7 @@
 		)
 		(uuid "219f49ce-393b-4809-b5c6-42e9a665da65")
 	)
-	(hierarchical_label "DDR_CH0_A_WCK"
+	(hierarchical_label "{DDR_CH0_A_WCK}"
 		(shape output)
 		(at 58.42 109.22 180)
 		(effects
@@ -29711,7 +29711,7 @@
 		)
 		(uuid "2a50a155-5320-4db2-84a4-8a72cb124447")
 	)
-	(hierarchical_label "DDR_CH1_D_WCK"
+	(hierarchical_label "{DDR_CH1_D_WCK}"
 		(shape output)
 		(at 449.58 109.22 0)
 		(effects
@@ -29722,7 +29722,7 @@
 		)
 		(uuid "2a807222-e0ec-473a-98f1-2b41f8196149")
 	)
-	(hierarchical_label "DDR_CH0_A_DM"
+	(hierarchical_label "{DDR_CH0_A_DM}"
 		(shape output)
 		(at 58.42 88.9 180)
 		(effects
@@ -29733,7 +29733,7 @@
 		)
 		(uuid "3bc9ce14-fd7f-4014-8721-fc2697537343")
 	)
-	(hierarchical_label "DDR_CH0_B_WCK"
+	(hierarchical_label "{DDR_CH0_B_WCK}"
 		(shape output)
 		(at 195.58 109.22 0)
 		(effects
@@ -29744,7 +29744,7 @@
 		)
 		(uuid "3ee2eb9d-dcd5-42b2-96a9-5e08a0c1393b")
 	)
-	(hierarchical_label "DDR_CH1_C_WCK"
+	(hierarchical_label "{DDR_CH1_C_WCK}"
 		(shape output)
 		(at 312.42 109.22 180)
 		(effects
@@ -29755,7 +29755,7 @@
 		)
 		(uuid "449ec1fb-b6cc-419a-857b-845fe96070b4")
 	)
-	(hierarchical_label "DDR_CH1_C_DM"
+	(hierarchical_label "{DDR_CH1_C_DM}"
 		(shape output)
 		(at 312.42 88.9 180)
 		(effects
@@ -29766,7 +29766,7 @@
 		)
 		(uuid "497984d9-42e9-4e34-a7bd-2f3f8dce7781")
 	)
-	(hierarchical_label "DDR_CH0_B_A"
+	(hierarchical_label "{DDR_CH0_B_A}"
 		(shape bidirectional)
 		(at 195.58 121.92 0)
 		(effects
@@ -29777,7 +29777,7 @@
 		)
 		(uuid "58b0b5ab-7440-4b2b-a7d6-b0fe32663b8c")
 	)
-	(hierarchical_label "DDR_CH0_B_LP4_CS"
+	(hierarchical_label "{DDR_CH0_B_LP4_CS}"
 		(shape output)
 		(at 208.28 157.48 0)
 		(effects
@@ -29788,7 +29788,7 @@
 		)
 		(uuid "6784fb9f-b65f-4dc5-851d-537f4d28ffa9")
 	)
-	(hierarchical_label "DDR_CH1_D_CS"
+	(hierarchical_label "{DDR_CH1_D_CS}"
 		(shape output)
 		(at 462.28 149.86 0)
 		(effects
@@ -29799,7 +29799,7 @@
 		)
 		(uuid "7e490b9d-52bc-4a13-8c63-636cd13e74f4")
 	)
-	(hierarchical_label "DDR_CH1_D_DM"
+	(hierarchical_label "{DDR_CH1_D_DM}"
 		(shape output)
 		(at 449.58 88.9 0)
 		(effects
@@ -29810,7 +29810,7 @@
 		)
 		(uuid "82aa76f2-b00e-4e8b-9177-df510bd7bb5e")
 	)
-	(hierarchical_label "DDR_CH0_A_DQ"
+	(hierarchical_label "{DDR_CH0_A_DQ}"
 		(shape bidirectional)
 		(at 58.42 45.72 180)
 		(effects
@@ -29821,7 +29821,7 @@
 		)
 		(uuid "86625ebf-78d2-4468-8c1d-6a84bade936f")
 	)
-	(hierarchical_label "DDR_CH1_C_DQS"
+	(hierarchical_label "{DDR_CH1_C_DQS}"
 		(shape bidirectional)
 		(at 312.42 96.52 180)
 		(effects
@@ -29832,7 +29832,7 @@
 		)
 		(uuid "941af91c-d27c-4678-874b-928db4ddc2f6")
 	)
-	(hierarchical_label "DDR_CH0_B_DQ"
+	(hierarchical_label "{DDR_CH0_B_DQ}"
 		(shape bidirectional)
 		(at 195.58 45.72 0)
 		(effects
@@ -29843,7 +29843,7 @@
 		)
 		(uuid "a512a18b-667e-4666-857e-508317521213")
 	)
-	(hierarchical_label "DDR_CH0_B_DM"
+	(hierarchical_label "{DDR_CH0_B_DM}"
 		(shape output)
 		(at 195.58 88.9 0)
 		(effects
@@ -29854,7 +29854,7 @@
 		)
 		(uuid "a858c2b2-1039-44ce-b642-bcd205eb3ef8")
 	)
-	(hierarchical_label "DDR_CH1_D_A"
+	(hierarchical_label "{DDR_CH1_D_A}"
 		(shape bidirectional)
 		(at 449.58 121.92 0)
 		(effects
@@ -29865,7 +29865,7 @@
 		)
 		(uuid "afae4ade-8d3d-447c-964a-188b800ecdd3")
 	)
-	(hierarchical_label "DDR_CH0_B_CS"
+	(hierarchical_label "{DDR_CH0_B_CS}"
 		(shape output)
 		(at 208.28 149.86 0)
 		(effects
@@ -29876,7 +29876,7 @@
 		)
 		(uuid "b098929e-de49-4859-9bd0-05f294a82c31")
 	)
-	(hierarchical_label "DDR_CH0_B_CK"
+	(hierarchical_label "{DDR_CH0_B_CK}"
 		(shape output)
 		(at 195.58 142.24 0)
 		(effects
@@ -29887,7 +29887,7 @@
 		)
 		(uuid "b1deb90a-4614-424c-ae75-ab60d7032a4f")
 	)
-	(hierarchical_label "DDR_CH1_C_DQ"
+	(hierarchical_label "{DDR_CH1_C_DQ}"
 		(shape bidirectional)
 		(at 312.42 45.72 180)
 		(effects
@@ -29898,7 +29898,7 @@
 		)
 		(uuid "bb9f5cf4-b368-4730-b278-d1085465ea13")
 	)
-	(hierarchical_label "DDR_CH0_B_DQS"
+	(hierarchical_label "{DDR_CH0_B_DQS}"
 		(shape bidirectional)
 		(at 195.58 96.52 0)
 		(effects
@@ -29909,7 +29909,7 @@
 		)
 		(uuid "be91496d-7d50-447a-a2e4-bd9574d8de4d")
 	)
-	(hierarchical_label "DDR_CH0_A_LP4_CS"
+	(hierarchical_label "{DDR_CH0_A_LP4_CS}"
 		(shape output)
 		(at 45.72 157.48 180)
 		(effects
@@ -29920,7 +29920,7 @@
 		)
 		(uuid "c5c42efd-4dd5-47d9-b4e0-4846467f3ed1")
 	)
-	(hierarchical_label "DDR_CH0_A_CS"
+	(hierarchical_label "{DDR_CH0_A_CS}"
 		(shape output)
 		(at 45.72 149.86 180)
 		(effects
@@ -29931,7 +29931,7 @@
 		)
 		(uuid "d316b0cf-b4c6-446e-8b51-0a146a21256a")
 	)
-	(hierarchical_label "DDR_CH1_D_DQ"
+	(hierarchical_label "{DDR_CH1_D_DQ}"
 		(shape bidirectional)
 		(at 449.58 45.72 0)
 		(effects
@@ -29942,7 +29942,7 @@
 		)
 		(uuid "d5801272-119b-4c8c-9ca2-2e3be0d41567")
 	)
-	(hierarchical_label "DDR_CH1_C_A"
+	(hierarchical_label "{DDR_CH1_C_A}"
 		(shape bidirectional)
 		(at 312.42 121.92 180)
 		(effects
@@ -29953,7 +29953,7 @@
 		)
 		(uuid "e3f57006-cdda-46dd-9be8-aef366ba142c")
 	)
-	(hierarchical_label "DDR_CH1_D_CK"
+	(hierarchical_label "{DDR_CH1_D_CK}"
 		(shape output)
 		(at 449.58 142.24 0)
 		(effects
@@ -29964,7 +29964,7 @@
 		)
 		(uuid "e8225ec6-22f7-47e0-a753-a05f837d54a7")
 	)
-	(hierarchical_label "DDR_CH1_C_CS"
+	(hierarchical_label "{DDR_CH1_C_CS}"
 		(shape output)
 		(at 299.72 149.86 180)
 		(effects
@@ -29975,7 +29975,7 @@
 		)
 		(uuid "f2861c5c-7257-45db-af6e-d0637cb1a44c")
 	)
-	(hierarchical_label "DDR_CH1_C_CK"
+	(hierarchical_label "{DDR_CH1_C_CK}"
 		(shape output)
 		(at 312.42 142.24 180)
 		(effects

@@ -429,7 +429,7 @@
         "uuid": "ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
       }
     ],
-    "used_designators": "X1,R1-31,C1-170,#PWR1-270,U1",
+    "used_designators": "J1,L1,SW1,X1,JP1,R1-54,D1-2,C1-318,FB1-2,#PWR1-484,U1-8",
     "variants": []
   },
   "sheets": [
@@ -468,6 +468,22 @@
     [
       "807bc9e4-e769-4f65-81a4-39b5d4a81675",
       "RK3588 PCIe30 PCIe20 SATA30"
+    ],
+    [
+      "613b23e8-a1cc-4d55-bb93-58ecd22fad2f",
+      "RK3588 SARADC GPIO"
+    ],
+    [
+      "6ff6fb77-660c-46f0-a01e-34f5f49cb47c",
+      "RK3588 GPIO"
+    ],
+    [
+      "c229bcd3-e780-49f8-9d65-882af2c8f473",
+      "LPDDR5X"
+    ],
+    [
+      "35c2e7a2-0ff4-411e-8940-5ae94e1bc54d",
+      "Micro SD Card"
     ]
   ],
   "text_variables": {},
