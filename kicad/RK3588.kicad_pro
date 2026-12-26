@@ -429,7 +429,7 @@
         "uuid": "ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
       }
     ],
-    "used_designators": "J1,L1,SW1,X1,JP1,R1-54,D1-2,C1-318,FB1-2,#PWR1-484,U1-8",
+    "used_designators": "FL1-24,J1-6,L1,SW1,X1,JP1,R1-110,D1-7,C1-350,FB1-6,#PWR1-550,Q1-23,U1-16",
     "variants": []
   },
   "sheets": [
@@ -484,6 +484,18 @@
     [
       "35c2e7a2-0ff4-411e-8940-5ae94e1bc54d",
       "Micro SD Card"
+    ],
+    [
+      "1e402646-4490-4d77-a051-0419f2cf8b77",
+      "HDMI2.0 RX"
+    ],
+    [
+      "81c01b19-66fb-4631-b807-32cc36a1f62f",
+      "HDMI2.1 TX"
+    ],
+    [
+      "4a7e9b37-56f7-43b4-8197-846e07ec544e",
+      "Camera MIPI CSI"
     ]
   ],
   "text_variables": {},

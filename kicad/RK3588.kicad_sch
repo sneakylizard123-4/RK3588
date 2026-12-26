@@ -82,6 +82,112 @@
 		)
 	)
 	(sheet
+		(at 254 101.6)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1e402646-4490-4d77-a051-0419f2cf8b77")
+		(property "Sheetname" "HDMI2.0 RX"
+			(at 254 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hdmi20-rx.kicad_sch"
+			(at 254 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HDMIIRX_DET_L" output
+			(at 279.4 104.14 0)
+			(uuid "c985c84a-f8a9-487f-a9c3-86e97ca2d1d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMIIRX_HPDOUT_H" input
+			(at 279.4 106.68 0)
+			(uuid "b4263dde-510f-470a-becd-82d6b9664988")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI_RX_CEC" output
+			(at 279.4 109.22 0)
+			(uuid "bbdc0a20-a08a-4006-8e72-600a561101e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI_RX_SCL_M1" output
+			(at 279.4 111.76 0)
+			(uuid "08351593-e595-459c-ae03-4333b8487399")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMI_RX_SDA_M1" bidirectional
+			(at 279.4 114.3 0)
+			(uuid "515a48b1-91c3-4e8c-9d32-c6373c2474ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{HDMI_RX}" bidirectional
+			(at 279.4 116.84 0)
+			(uuid "afa71b6e-936d-49ec-8cdd-a028612a1ef5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 63.5 25.4)
 		(size 50.8 50.8)
 		(exclude_from_sim no)
@@ -575,6 +681,202 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 152.4)
+		(size 25.4 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4a7e9b37-56f7-43b4-8197-846e07ec544e")
+		(property "Sheetname" "Camera MIPI CSI"
+			(at 254 151.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "camera_mipi_csi.kicad_sch"
+			(at 254 203.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAM2_RST_L" input
+			(at 279.4 154.94 0)
+			(uuid "22593089-cc7a-480f-89bd-ea2bd292c5ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CM_RST_L" output
+			(at 279.4 157.48 0)
+			(uuid "f8f7daa6-29d7-475f-a004-cb299b8ce97b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CM_RST_L_1" input
+			(at 279.4 160.02 0)
+			(uuid "f304c9af-7252-4349-81c6-c3f6f37da8e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CAM1_CLKOUT" input
+			(at 279.4 162.56 0)
+			(uuid "728a27ec-4f10-4e73-9655-29a733369454")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CAM2_CLKOUT" input
+			(at 279.4 165.1 0)
+			(uuid "912f72e8-233a-4404-b3f0-c7f866269371")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CAM3_CLKOUT" input
+			(at 279.4 167.64 0)
+			(uuid "83f4c246-c69f-47b5-a48c-f9567116de26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CAM4_CLKOUT" input
+			(at 279.4 170.18 0)
+			(uuid "2b41113f-2dc0-442a-8c2a-e7e5314e9ca0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CSI0_PDN0_H" input
+			(at 279.4 172.72 0)
+			(uuid "4c3c4f87-1dc2-4158-93b3-8f7ffac52498")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CSI0_PDN1_H" output
+			(at 279.4 175.26 0)
+			(uuid "34b604a1-53b5-467b-9e2c-da8ed21d8c75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CSI1_PDN2_H" input
+			(at 279.4 177.8 0)
+			(uuid "d10a0f06-8e2b-4321-8696-7ea6a952828e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIPI_CSI1_PDN4_H" output
+			(at 279.4 180.34 0)
+			(uuid "2f01296f-d083-4f27-9a8a-b1f82251a62b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{I2C3_M0_MIPI}" bidirectional
+			(at 279.4 182.88 0)
+			(uuid "1fcf0209-0e3f-44c4-ab79-f43720d3af1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{I2C4}" bidirectional
+			(at 279.4 185.42 0)
+			(uuid "478f3e9b-87ab-4a35-b55a-f93879759b1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MIPI_CSI0}" output
+			(at 279.4 187.96 0)
+			(uuid "5b4ec756-438e-44e0-a7c8-6cf24efe36d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{MIPI_CSI1}" output
+			(at 279.4 190.5 0)
+			(uuid "d5199bad-2056-4d93-b40d-9894d509d98c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
+					(page "16")
 				)
 			)
 		)
@@ -2195,6 +2497,172 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
 					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 292.1 101.6)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "81c01b19-66fb-4631-b807-32cc36a1f62f")
+		(property "Sheetname" "HDMI2.1 TX"
+			(at 292.1 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hdmi21-tx.kicad_sch"
+			(at 292.1 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HDMI0_TX_ON_H" input
+			(at 292.1 104.14 180)
+			(uuid "8eb857a8-6c44-4f09-8380-0b6cf31b49e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMI1_TX_ON_H" input
+			(at 342.9 104.14 0)
+			(uuid "deeaec7a-65dd-4fa0-9cbe-1461af1b80db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMITX0_CEC_M" input
+			(at 292.1 106.68 180)
+			(uuid "2ce36656-0d6e-448f-94ce-81f090ef094f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMITX0_HPDIN_M1" output
+			(at 292.1 109.22 180)
+			(uuid "f43e529c-f05f-4dce-adf7-34ea1078dc4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMITX0_SCL_M0" input
+			(at 292.1 111.76 180)
+			(uuid "0cefdb38-a0b8-4753-b979-d7dfba554855")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMITX0_SDA_M0" bidirectional
+			(at 292.1 114.3 180)
+			(uuid "39c3238a-29e0-4de9-a0c5-e0a2786b8150")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HDMITX1_CEC_M" input
+			(at 342.9 106.68 0)
+			(uuid "4c4d15ed-8093-4e42-bd09-cd235d52918b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMITX1_HPDIN_M1" output
+			(at 342.9 109.22 0)
+			(uuid "b8540e47-bbf3-4f14-a510-b92a6277915b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMITX1_SCL_M0" input
+			(at 342.9 111.76 0)
+			(uuid "14a52259-fbbd-4910-8be8-649ca84a1449")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HDMITX1_SDA_M0" bidirectional
+			(at 342.9 114.3 0)
+			(uuid "5fbd1457-3479-4ef6-883f-a8007011ee92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{HDMI0_TX/eDP0_TX}" input
+			(at 292.1 116.84 180)
+			(uuid "3ef892e9-9eed-411a-bb2e-e286bda5eb46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{HDMI1_TX/eDP1_TX}" input
+			(at 342.9 116.84 0)
+			(uuid "892dfefe-0fac-4248-84d2-8bcde51345bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
+					(page "15")
 				)
 			)
 		)
