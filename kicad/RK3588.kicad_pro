@@ -429,7 +429,7 @@
         "uuid": "ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
       }
     ],
-    "used_designators": "FL1-24,J1-6,L1,SW1,X1,JP1,R1-110,D1-7,C1-350,FB1-6,#PWR1-550,Q1-23,U1-16",
+    "used_designators": "R1-175,X1-2,JP1,L1-8,FB1-11,J1-14,#PWR1-665,Y1,FL1-24,RN1,SW1,Q1-24,D1-10,U1-28,C1-445",
     "variants": []
   },
   "sheets": [
@@ -496,6 +496,30 @@
     [
       "4a7e9b37-56f7-43b4-8197-846e07ec544e",
       "Camera MIPI CSI"
+    ],
+    [
+      "cb031d2a-ef4f-4d05-b8e5-e332a8a5396c",
+      "LCD MIPI DSI"
+    ],
+    [
+      "0aa55a7c-f868-4058-b557-c6f374a98c72",
+      "Audio Codec"
+    ],
+    [
+      "e3a9a6e3-bde1-465d-8796-761156427a66",
+      "SPIe MMC Flash"
+    ],
+    [
+      "6e01cad9-b3c3-4479-beb3-f17201fe6c1e",
+      "PCIe WIFI"
+    ],
+    [
+      "8e96eb0a-d614-4b4f-8f84-da3b59c6e019",
+      "m.2 B-Key 4G"
+    ],
+    [
+      "8e512037-48c3-442d-ace4-7e8abaff1aeb",
+      "PCIe3.0 M Key x2"
     ]
   ],
   "text_variables": {},

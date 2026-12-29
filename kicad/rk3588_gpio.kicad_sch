@@ -24404,7 +24404,7 @@
 		)
 		(uuid "b6514b30-7b4a-4e9e-b4d4-7b55d80775c5")
 	)
-	(hierarchical_label "~{PCIE30x1_PERST_M1_L}"
+	(hierarchical_label "~{PCIE30x1_0_PERST_M1_L}"
 		(shape output)
 		(at 469.9 106.68 0)
 		(effects

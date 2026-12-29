@@ -23201,35 +23201,15 @@
 		)
 		(uuid "ff3921c7-dd3a-4e0d-8f7f-32031e12e365")
 	)
-	(label "eMMC_DATA_STROBE"
-		(at 203.2 132.08 180)
+	(label "eMMC_D4"
+		(at 228.6 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "0e1ce9f8-c209-44a3-80dd-b35cd5e36977")
-	)
-	(label "eMMC_D5"
-		(at 177.8 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "13dd2da0-9d76-4ed8-ae6c-c33904ce5eb6")
-	)
-	(label "~{eMMC_RST}"
-		(at 203.2 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2b2bf22d-736c-4c6c-adad-d135d9a4aea2")
+		(uuid "2eb7a5ae-20cb-4d37-bb20-20033cfd0e8e")
 	)
 	(label "SDMMC_CLK/MCU_JTAG_TMS_M0"
 		(at 228.6 256.54 180)
@@ -23241,35 +23221,35 @@
 		)
 		(uuid "3320b250-4fab-4e4f-859a-0a6a89f6823b")
 	)
-	(label "eMMC_D4"
-		(at 177.8 114.3 180)
+	(label "eMMC_D3"
+		(at 228.6 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "37da6d56-8ae6-4fe5-a0a0-df2dc1d83662")
+		(uuid "4040b158-77c3-4a05-b907-de0d9f960a85")
 	)
-	(label "eMMC_D0"
-		(at 177.8 104.14 180)
+	(label "eMMC_D5"
+		(at 228.6 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "625f348e-ae89-413a-a94b-5c7b0c08cb82")
+		(uuid "5f87956e-87b1-4d19-ac07-2cc107bd6ca9")
 	)
 	(label "eMMC_D1"
-		(at 177.8 106.68 180)
+		(at 228.6 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "832256f6-48ad-4a8f-bc73-b6c7573c1991")
+		(uuid "700c0802-9b65-4dbe-8da9-e7ef178f8f68")
 	)
 	(label "SDMMC_CMD/MCU_JTAG_TCK_M0"
 		(at 228.6 254 180)
@@ -23281,6 +23261,26 @@
 		)
 		(uuid "857e3ac7-9b8b-46c1-a63e-cb0e638d93b8")
 	)
+	(label "eMMC_DATA_STROBE"
+		(at 228.6 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "86452e03-a7a3-4022-9f80-fa92e10a5391")
+	)
+	(label "~{eMMC_RST}"
+		(at 228.6 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "89c2ac3d-d4ba-4872-a44e-2b39a7a87154")
+	)
 	(label "SDMMC_D2{slash}JTAG_TCK_M0"
 		(at 228.6 248.92 180)
 		(effects
@@ -23290,26 +23290,6 @@
 			(justify right bottom)
 		)
 		(uuid "992757e7-6703-4454-88c3-c17f9fc6c6c1")
-	)
-	(label "eMMC_D6"
-		(at 177.8 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a1b4d676-c29b-4996-880d-feb86397d713")
-	)
-	(label "eMMC_CMD"
-		(at 203.2 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a51a61af-0537-4c34-b833-9fcfcf25dbed")
 	)
 	(label "SDMMC_D0"
 		(at 228.6 243.84 180)
@@ -23331,26 +23311,6 @@
 		)
 		(uuid "b7930155-5007-4e0b-acbc-8255c8e2180a")
 	)
-	(label "eMMC_D2"
-		(at 177.8 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c192b6b6-3bcf-4dba-aabe-9c63130ac730")
-	)
-	(label "eMMC_D3"
-		(at 177.8 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c199438b-d96c-4e2b-90a2-b5bac00a691d")
-	)
 	(label "SDMMC_D1"
 		(at 228.6 246.38 180)
 		(effects
@@ -23362,24 +23322,64 @@
 		(uuid "c1a54232-a4a1-4248-9c0a-d93b20397ecc")
 	)
 	(label "eMMC_CLKOUT"
-		(at 203.2 129.54 180)
+		(at 228.6 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "cb64b2e3-d3e8-4d6b-ad6c-2ee0f45d6f99")
+		(uuid "c1fed6f3-500d-4e7b-b006-6ee6499b1eb1")
+	)
+	(label "eMMC_D0"
+		(at 228.6 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c91f8680-00c3-48a9-90e7-d6abf3262004")
+	)
+	(label "eMMC_D6"
+		(at 228.6 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cd8404d2-b4bb-489a-bdbe-c4ade4e75737")
+	)
+	(label "eMMC_CMD"
+		(at 228.6 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d6f7d13f-a84a-4eca-a4ad-4f8156c459d7")
+	)
+	(label "eMMC_D2"
+		(at 228.6 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d9505e74-4e8c-4d55-8d2d-71fd849f8a6b")
 	)
 	(label "eMMC_D7"
-		(at 177.8 121.92 180)
+		(at 228.6 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "d3e2018b-e49e-497d-9e86-6d093fd647f8")
+		(uuid "dea027e3-f8b7-4ef8-9091-364c5f1c14ff")
 	)
 	(hierarchical_label "{SDMMC}"
 		(shape bidirectional)
