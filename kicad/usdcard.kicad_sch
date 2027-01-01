@@ -1979,7 +1979,7 @@
 		)
 		(uuid "15ab0252-de57-4d64-aea7-e9dbe2d56f1f")
 	)
-	(hierarchical_label "SDMMC_DET_L"
+	(hierarchical_label "~{SDMMC_DET}"
 		(shape input)
 		(at 214.63 88.9 180)
 		(effects

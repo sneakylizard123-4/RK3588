@@ -5,6 +5,416 @@
 	(uuid "59218b2d-fe77-46e7-887b-574f964f18dc")
 	(paper "A2")
 	(lib_symbols
+		(symbol "BWCU00201212121M02:BWCU00201212121M02"
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FL"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BWCU00201212121M02"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+				(at 0 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+				(at 0 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Chilisin Elec"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "BWCU00201212121M02"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C6756033"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "EMI filter common mode choke"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*FILTER*ARRAY*0805*4P*2.0*1.3* L_* L_CommonMode*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BWCU00201212121M02_0_1"
+				(circle
+					(center -3.048 1.524)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -3.048 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.032) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0.508) (xy 2.54 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.032) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.524 2.032)
+					(mid -2.032 1.5262)
+					(end -2.54 2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.54 -2.032)
+					(mid -2.032 -1.5262)
+					(end -1.524 -2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.508 2.032)
+					(mid -1.016 1.5262)
+					(end -1.524 2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.524 -2.032)
+					(mid -1.016 -1.5262)
+					(end -0.508 -2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.508 2.032)
+					(mid 0 1.5262)
+					(end -0.508 2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.508 -2.032)
+					(mid 0 -1.5262)
+					(end 0.508 -2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.524 2.032)
+					(mid 1.016 1.5262)
+					(end 0.508 2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.508 -2.032)
+					(mid 1.016 -1.5262)
+					(end 1.524 -2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.54 2.032)
+					(mid 2.032 1.5262)
+					(end 1.524 2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.524 -2.032)
+					(mid 2.032 -1.5262)
+					(end 2.54 -2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -0.508) (xy -2.54 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.032) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BWCU00201212121M02_1_1"
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:HDMI_A_1.4"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -531,383 +941,6 @@
 						)
 					)
 					(number "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:Filter_EMI_LL"
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FL"
-				(at 0 4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Filter_EMI_LL"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "EMI 2-inductor filter"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "EMI filter"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "L_* L_CommonMode*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Filter_EMI_LL_0_1"
-				(circle
-					(center -3.048 1.524)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -3.048 -1.27)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.032) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.508) (xy 2.54 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.032) (xy -2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 2.032)
-					(mid -2.032 1.5262)
-					(end -2.54 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.54 -2.032)
-					(mid -2.032 -1.5262)
-					(end -1.524 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.508 2.032)
-					(mid -1.016 1.5262)
-					(end -1.524 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 -2.032)
-					(mid -1.016 -1.5262)
-					(end -0.508 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.508 2.032)
-					(mid 0 1.5262)
-					(end -0.508 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.508 -2.032)
-					(mid 0 -1.5262)
-					(end 0.508 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 2.032)
-					(mid 1.016 1.5262)
-					(end 0.508 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.508 -2.032)
-					(mid 1.016 -1.5262)
-					(end 1.524 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.54 2.032)
-					(mid 2.032 1.5262)
-					(end 1.524 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 -2.032)
-					(mid 2.032 -1.5262)
-					(end 2.54 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.508) (xy -2.54 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.032) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Filter_EMI_LL_1_1"
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3455,16 +3488,6 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "find parts for filters"
-		(exclude_from_sim no)
-		(at 179.07 132.842 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-			)
-		)
-		(uuid "55a0927f-d142-4cda-a8ac-e96687692f40")
 	)
 	(junction
 		(at 127 157.48)
@@ -6258,6 +6281,244 @@
 		)
 	)
 	(symbol
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 101.6 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "23263757-b31e-4f14-8ce7-8a1d67e63080")
+		(property "Reference" "FL27"
+			(at 101.219 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BWCU00201212121M02"
+			(at 101.219 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 101.6 105.664 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 101.6 105.664 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Chilisin Elec"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BWCU00201212121M02"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C6756033"
+			(at 101.6 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7516b3f-be8b-4a4c-9146-2bf13fee7daa")
+		)
+		(pin "3"
+			(uuid "77fe3cbc-33b0-401f-b1ae-e38d76b623b6")
+		)
+		(pin "2"
+			(uuid "7c667a33-71a7-4f6e-a59c-320400df68f3")
+		)
+		(pin "4"
+			(uuid "4c3b4585-f746-486e-9629-1e5f4f09c49b")
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
+					(reference "FL27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 76.2 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a699da4-8904-477d-ad1e-8d2c152da61d")
+		(property "Reference" "FL32"
+			(at 75.819 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BWCU00201212121M02"
+			(at 75.819 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 76.2 159.004 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 76.2 159.004 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Chilisin Elec"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BWCU00201212121M02"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C6756033"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abe0829e-9103-43d5-b834-45dfc21428e1")
+		)
+		(pin "3"
+			(uuid "0bcb083d-882a-4097-81a4-d488fbc02537")
+		)
+		(pin "2"
+			(uuid "38a365e1-fee3-46d6-b1e6-6cc87520427c")
+		)
+		(pin "4"
+			(uuid "8376ce8b-a67d-4496-9f39-b9ed6b3924d7")
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
+					(reference "FL32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 63.5 68.58 0)
 		(unit 1)
@@ -6334,92 +6595,6 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
 					(reference "R60")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 101.6 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "324aad78-e23d-4d64-99da-f824299ddf3a")
-		(property "Reference" "FL6"
-			(at 101.219 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Filter_EMI_LL"
-			(at 101.219 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 101.6 118.364 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 118.364 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 101.6 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "08100d3e-090a-49ea-8006-e3dd99f7a466")
-		)
-		(pin "3"
-			(uuid "ff0d7f46-c009-4511-a205-05985d8cad5c")
-		)
-		(pin "4"
-			(uuid "4a55e6b1-f8a9-4b61-a795-d05d486a7096")
-		)
-		(pin "1"
-			(uuid "796bba88-87a6-44c5-a79d-c97a5ca689d2")
-		)
-		(instances
-			(project "RK3588"
-				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL6")
 					(unit 1)
 				)
 			)
@@ -7006,92 +7181,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 101.6 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f0b90c1-7daf-4615-ad2e-6dea8711dc60")
-		(property "Reference" "FL7"
-			(at 101.219 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Filter_EMI_LL"
-			(at 101.219 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 101.6 143.764 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 143.764 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 101.6 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1d881da8-4563-4c79-9adf-f273e3efde75")
-		)
-		(pin "3"
-			(uuid "6f31b3f2-7e76-42f9-9762-791293ed85c7")
-		)
-		(pin "4"
-			(uuid "8b8e450d-fd92-4427-8ef2-b46dfb30f8a7")
-		)
-		(pin "1"
-			(uuid "4fd51cbd-90d9-4a8d-a0f1-adf21f0ef4d5")
-		)
-		(instances
-			(project "RK3588"
-				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 76.2 203.2 0)
 		(unit 1)
@@ -7412,6 +7501,244 @@
 		)
 	)
 	(symbol
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 101.6 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b7b9ebf-c9ae-4d92-a6d8-0f320f503170")
+		(property "Reference" "FL29"
+			(at 101.219 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BWCU00201212121M02"
+			(at 101.219 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 101.6 118.364 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 101.6 118.364 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Chilisin Elec"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BWCU00201212121M02"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C6756033"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65cae317-d69d-4294-9d6a-1f9d8a3574bb")
+		)
+		(pin "3"
+			(uuid "cf824a1e-d981-4394-b620-0d21e2aeb6e8")
+		)
+		(pin "2"
+			(uuid "ecc5b0a1-c773-4440-9ae1-52cf4ebaba61")
+		)
+		(pin "4"
+			(uuid "46714bf6-2d4a-4cbf-a7cc-9d98006eccbf")
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
+					(reference "FL29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 101.6 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f43f8a3-12d3-4436-9303-7dce1005244e")
+		(property "Reference" "FL31"
+			(at 101.219 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BWCU00201212121M02"
+			(at 101.219 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 101.6 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 101.6 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 101.6 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Chilisin Elec"
+			(at 101.6 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BWCU00201212121M02"
+			(at 101.6 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C6756033"
+			(at 101.6 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5deb1ba9-0ec9-42b6-99e6-cf05c41a332f")
+		)
+		(pin "3"
+			(uuid "b10abd68-4ac7-4e71-8248-ceb5eef5ea41")
+		)
+		(pin "2"
+			(uuid "ff093486-cc31-4fe1-91cc-da90937079fc")
+		)
+		(pin "4"
+			(uuid "3681d3fe-6d51-43b3-b82c-471cf410b08a")
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
+					(reference "FL31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 137.16 130.81 0)
 		(unit 1)
@@ -7484,92 +7811,6 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
 					(reference "#PWR0499")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 76.2 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "68622bd8-db8f-453f-afbe-5e2c56ef1327")
-		(property "Reference" "FL1"
-			(at 75.819 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Filter_EMI_LL"
-			(at 75.819 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 76.2 108.204 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 108.204 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 76.2 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "93e546ca-247a-4cb8-b756-74f39f5dbda7")
-		)
-		(pin "3"
-			(uuid "b780eb79-f167-4f73-ad5a-a91ef79376c4")
-		)
-		(pin "4"
-			(uuid "043ed765-1073-4073-90a1-5bdef09b96f1")
-		)
-		(pin "1"
-			(uuid "6e4dfb20-fcb6-4e74-ab77-6b20d65a4539")
-		)
-		(instances
-			(project "RK3588"
-				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL1")
 					(unit 1)
 				)
 			)
@@ -7814,92 +8055,6 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
 					(reference "R58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 101.6 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84386cc5-7a3f-47f9-bb0f-0e59106be699")
-		(property "Reference" "FL8"
-			(at 101.219 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Filter_EMI_LL"
-			(at 101.219 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 101.6 156.464 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 156.464 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 101.6 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "39890626-ed48-4011-9cd1-55d5c7ac4eb7")
-		)
-		(pin "3"
-			(uuid "c38ac863-b75c-462e-bf24-4ffc8bea68fc")
-		)
-		(pin "4"
-			(uuid "9961b3e9-be53-435a-9f5f-d7ff3eb73066")
-		)
-		(pin "1"
-			(uuid "df694db4-35d2-4038-aa56-6e30f29a6f92")
-		)
-		(instances
-			(project "RK3588"
-				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL8")
 					(unit 1)
 				)
 			)
@@ -9070,92 +9225,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 76.2 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b23597aa-c9be-40d9-8517-29e60bc70ef1")
-		(property "Reference" "FL2"
-			(at 75.819 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Filter_EMI_LL"
-			(at 75.819 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 76.2 120.904 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 120.904 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 76.2 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "459576e9-cd5b-4e65-bad7-a951286361a5")
-		)
-		(pin "3"
-			(uuid "fe041e86-9b4e-4883-ac2f-19eedb891e58")
-		)
-		(pin "4"
-			(uuid "43230867-b9e8-4faf-97af-8896942af68b")
-		)
-		(pin "1"
-			(uuid "dce05cfe-5133-4a6d-b113-c8428bbbfa75")
-		)
-		(instances
-			(project "RK3588"
-				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 81.28 327.66 0)
 		(unit 1)
@@ -9234,8 +9303,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 76.2 160.02 0)
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 76.2 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9244,9 +9313,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b49ff85e-5bc2-483a-bbd6-df571ae4aa57")
-		(property "Reference" "FL4"
-			(at 75.819 152.4 0)
+		(uuid "ba06aff5-7e6d-4887-9cb5-5feefc16fae2")
+		(property "Reference" "FL30"
+			(at 75.819 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9255,8 +9324,8 @@
 				)
 			)
 		)
-		(property "Value" "Filter_EMI_LL"
-			(at 75.819 154.94 0)
+		(property "Value" "BWCU00201212121M02"
+			(at 75.819 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9265,8 +9334,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 76.2 159.004 0)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 76.2 146.304 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9276,8 +9345,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 76.2 159.004 0)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 76.2 146.304 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9287,8 +9356,8 @@
 				)
 			)
 		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 76.2 160.02 0)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 76.2 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9298,22 +9367,55 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "bf6d30fc-6685-4295-97c1-613eb623a3a6")
+		(property "Manufacturer" "Chilisin Elec"
+			(at 76.2 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "3"
-			(uuid "3f98666c-1801-40eb-86c0-73ff1b4eb02c")
+		(property "MPN" "BWCU00201212121M02"
+			(at 76.2 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "4"
-			(uuid "47a1f1d7-74a9-4dfc-a456-21a1ebb38cd7")
+		(property "LCSC Part" "C6756033"
+			(at 76.2 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "eed71995-15d3-4475-b105-9c123f21a970")
+			(uuid "a4cda202-2a67-4355-8773-08691d586ef8")
+		)
+		(pin "3"
+			(uuid "0a69db81-cb84-48f5-b1c6-3ded89789927")
+		)
+		(pin "2"
+			(uuid "1f0de092-5da9-4f95-9742-1437c64249a2")
+		)
+		(pin "4"
+			(uuid "937784da-d28c-488b-9072-e2c5847464fc")
 		)
 		(instances
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL4")
+					(reference "FL30")
 					(unit 1)
 				)
 			)
@@ -9630,6 +9732,125 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
 					(reference "#PWR0491")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 101.6 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2e84a0a-6add-44e3-9d83-45c40595a538")
+		(property "Reference" "FL33"
+			(at 101.219 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BWCU00201212121M02"
+			(at 101.219 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 101.6 156.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 101.6 156.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 101.6 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Chilisin Elec"
+			(at 101.6 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BWCU00201212121M02"
+			(at 101.6 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C6756033"
+			(at 101.6 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "214e8715-bf85-4a5d-b27b-10f7afb924c8")
+		)
+		(pin "3"
+			(uuid "a176f04b-5f47-405f-b3a8-1d0fb1965943")
+		)
+		(pin "2"
+			(uuid "45693b03-f69b-4a74-bd5b-718440f62c60")
+		)
+		(pin "4"
+			(uuid "bca0fb49-258b-48ea-9cf7-849cd3314c15")
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
+					(reference "FL33")
 					(unit 1)
 				)
 			)
@@ -10308,8 +10529,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 76.2 147.32 0)
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 76.2 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10318,9 +10539,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ef96d08f-1783-4cf5-b9c0-31ba85b14175")
-		(property "Reference" "FL3"
-			(at 75.819 139.7 0)
+		(uuid "e8963ac2-ed0c-4bca-bfe2-d29dacd8a92c")
+		(property "Reference" "FL26"
+			(at 75.819 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10329,8 +10550,8 @@
 				)
 			)
 		)
-		(property "Value" "Filter_EMI_LL"
-			(at 75.819 142.24 0)
+		(property "Value" "BWCU00201212121M02"
+			(at 75.819 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10339,8 +10560,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 76.2 146.304 0)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 76.2 108.204 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10350,8 +10571,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 76.2 146.304 0)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 76.2 108.204 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10361,8 +10582,8 @@
 				)
 			)
 		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 76.2 147.32 0)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 76.2 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10372,30 +10593,63 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "d790d1e0-f287-429a-9d28-5e1683dc57e7")
+		(property "Manufacturer" "Chilisin Elec"
+			(at 76.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "3"
-			(uuid "0346de81-8f66-44b7-a75b-6355256fa0da")
+		(property "MPN" "BWCU00201212121M02"
+			(at 76.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "4"
-			(uuid "9435a4b0-accd-427c-bc69-85b8c1aaade5")
+		(property "LCSC Part" "C6756033"
+			(at 76.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "ba85dfac-d055-4f78-9a1b-656c0fb1643a")
+			(uuid "d612eb91-6e39-496c-9650-205cbde2b5a3")
+		)
+		(pin "3"
+			(uuid "410fa62f-ba31-40bc-89de-59ad1dd88b51")
+		)
+		(pin "2"
+			(uuid "6bc68267-22c9-442f-b2dc-c09f147655d8")
+		)
+		(pin "4"
+			(uuid "670e0564-4976-4fbb-bd9c-59c23c44e7e9")
 		)
 		(instances
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL3")
+					(reference "FL26")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:Filter_EMI_LL")
-		(at 101.6 106.68 0)
+		(lib_id "BWCU00201212121M02:BWCU00201212121M02")
+		(at 76.2 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10404,9 +10658,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f2752fc0-8486-47b7-b2f2-03a97e659d89")
-		(property "Reference" "FL5"
-			(at 101.219 99.06 0)
+		(uuid "f18d775b-af3d-46a0-b8db-5fc38b7049d8")
+		(property "Reference" "FL28"
+			(at 75.819 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10415,8 +10669,8 @@
 				)
 			)
 		)
-		(property "Value" "Filter_EMI_LL"
-			(at 101.219 101.6 0)
+		(property "Value" "BWCU00201212121M02"
+			(at 75.819 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10425,8 +10679,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x105NL_1"
-			(at 101.6 105.664 0)
+		(property "Footprint" "BWCU00201212121M02:FILTER-ARRAY-SMD_0805-4P-L2.0-W1.3-BL_BWCU"
+			(at 76.2 120.904 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10436,8 +10690,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 101.6 105.664 0)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C6756033"
+			(at 76.2 120.904 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10447,8 +10701,8 @@
 				)
 			)
 		)
-		(property "Description" "EMI 2-inductor filter"
-			(at 101.6 106.68 0)
+		(property "Description" "120Ω@100MHz 400mA 2-line common mode choke, SMD-4P 2.0x1.3mm"
+			(at 76.2 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10458,22 +10712,55 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "8bee3f8b-f341-48eb-9426-40941a4f173e")
+		(property "Manufacturer" "Chilisin Elec"
+			(at 76.2 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "3"
-			(uuid "000d6a31-9f54-480e-982d-cbc9ac0626f3")
+		(property "MPN" "BWCU00201212121M02"
+			(at 76.2 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "4"
-			(uuid "5ec75a42-fa38-4e44-95e5-f2436ad6e1d8")
+		(property "LCSC Part" "C6756033"
+			(at 76.2 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "2065d28d-7ff5-46ba-a432-36cdb1f1787c")
+			(uuid "dcb62a16-8048-4967-b39b-d122f1b3ea52")
+		)
+		(pin "3"
+			(uuid "06057ee7-8635-443f-8fed-958858f783d4")
+		)
+		(pin "2"
+			(uuid "8b101436-9eed-497b-a8b1-f649858ed989")
+		)
+		(pin "4"
+			(uuid "3e649d7a-309f-43be-bad3-1a97122593c9")
 		)
 		(instances
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b/1e402646-4490-4d77-a051-0419f2cf8b77"
-					(reference "FL5")
+					(reference "FL28")
 					(unit 1)
 				)
 			)

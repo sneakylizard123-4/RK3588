@@ -4535,7 +4535,7 @@
 		)
 		(uuid "183a7aba-e7d3-4c09-93f0-00decdb3fc75")
 	)
-	(label "PCIE30_PORT0_REFCLKN_IN"
+	(label "PCIE30_PORT1_REFCLKN_IN"
 		(at 177.8 165.1 0)
 		(effects
 			(font
@@ -4545,7 +4545,7 @@
 		)
 		(uuid "246fbfbf-3627-4ef7-8549-c13d67ec8900")
 	)
-	(label "PCIE30_PORT0_RX0P"
+	(label "PCIE30_PORT1_RX0P"
 		(at 177.8 93.98 0)
 		(effects
 			(font
@@ -4555,7 +4555,7 @@
 		)
 		(uuid "36f1cee3-559e-42ad-b912-fc156fddc94a")
 	)
-	(label "PCIE30_PORT0_REFCLKP_IN"
+	(label "PCIE30_PORT1_REFCLKP_IN"
 		(at 177.8 162.56 0)
 		(effects
 			(font
@@ -4565,7 +4565,7 @@
 		)
 		(uuid "3f41f259-cb0b-47af-a1be-d126744dad57")
 	)
-	(label "PCIE30_PORT0_TX0N"
+	(label "PCIE30_PORT1_TX0N"
 		(at 177.8 101.6 0)
 		(effects
 			(font
@@ -4615,7 +4615,7 @@
 		)
 		(uuid "66df72c0-3184-4476-89f3-872ba3f5baa9")
 	)
-	(label "PCIE30_PORT0_TX1P"
+	(label "PCIE30_PORT1_TX1P"
 		(at 177.8 109.22 0)
 		(effects
 			(font
@@ -4625,7 +4625,7 @@
 		)
 		(uuid "75c3466f-5864-454b-aebc-67a530727fc4")
 	)
-	(label "PCIE30_PORT0_RX0N"
+	(label "PCIE30_PORT1_RX0N"
 		(at 177.8 96.52 0)
 		(effects
 			(font
@@ -4655,7 +4655,7 @@
 		)
 		(uuid "8b01c802-d855-4652-9946-a84a79743ed6")
 	)
-	(label "PCIE30_PORT0_RX1P"
+	(label "PCIE30_PORT1_RX1P"
 		(at 177.8 104.14 0)
 		(effects
 			(font
@@ -4665,7 +4665,7 @@
 		)
 		(uuid "94644688-e379-4152-b192-89f30b8571b1")
 	)
-	(label "PCIE30_PORT0_RX1N"
+	(label "PCIE30_PORT1_RX1N"
 		(at 177.8 106.68 0)
 		(effects
 			(font
@@ -4695,7 +4695,7 @@
 		)
 		(uuid "df0144a3-bdb0-4e9e-ac7f-6b042992771a")
 	)
-	(label "PCIE30_PORT0_TX1N"
+	(label "PCIE30_PORT1_TX1N"
 		(at 177.8 111.76 0)
 		(effects
 			(font
@@ -4705,7 +4705,7 @@
 		)
 		(uuid "f0fac487-e7c1-4910-b1d2-6b800771e20f")
 	)
-	(label "PCIE30_PORT0_TX0P"
+	(label "PCIE30_PORT1_TX0P"
 		(at 177.8 99.06 0)
 		(effects
 			(font
@@ -4781,7 +4781,7 @@
 		)
 		(uuid "68f99227-5806-4833-b6cf-041f836735d6")
 	)
-	(hierarchical_label "{PCIE30_PORT0}"
+	(hierarchical_label "{PCIE30_PORT1}"
 		(shape bidirectional)
 		(at 172.72 91.44 180)
 		(effects

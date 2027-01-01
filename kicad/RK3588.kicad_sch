@@ -6,7 +6,7 @@
 	(paper "A2")
 	(lib_symbols)
 	(sheet
-		(at 304.8 228.6)
+		(at 254 233.68)
 		(size 25.4 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +22,7 @@
 		)
 		(uuid "0aa55a7c-f868-4058-b557-c6f374a98c72")
 		(property "Sheetname" "Audio Codec"
-			(at 304.8 227.8884 0)
+			(at 254 232.9684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "audio_codec.kicad_sch"
-			(at 304.8 254.5846 0)
+			(at 254 259.6646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44,7 +44,7 @@
 			)
 		)
 		(pin "I2C7_SCL_M0_CODEC" input
-			(at 330.2 231.14 0)
+			(at 279.4 236.22 0)
 			(uuid "aea3dcae-a37b-474a-b2d5-3ad8f313bf66")
 			(effects
 				(font
@@ -54,7 +54,7 @@
 			)
 		)
 		(pin "I2C7_SDA_M0_CODEC" input
-			(at 330.2 233.68 0)
+			(at 279.4 238.76 0)
 			(uuid "2e5df10c-53a4-4d58-8508-b1982545f930")
 			(effects
 				(font
@@ -64,7 +64,7 @@
 			)
 		)
 		(pin "I2S0_LRCK_TX" input
-			(at 330.2 236.22 0)
+			(at 279.4 241.3 0)
 			(uuid "17ef83b7-7e89-4a53-8871-8a669ab2edfd")
 			(effects
 				(font
@@ -74,7 +74,7 @@
 			)
 		)
 		(pin "I2S0_MCLK" input
-			(at 330.2 238.76 0)
+			(at 279.4 243.84 0)
 			(uuid "8d31876b-878b-4270-b4e8-64b1b4c4ff5f")
 			(effects
 				(font
@@ -84,7 +84,7 @@
 			)
 		)
 		(pin "I2S0_SCLK_TX" input
-			(at 330.2 241.3 0)
+			(at 279.4 246.38 0)
 			(uuid "4ed02ae5-ea21-4fb6-b58f-2c37e4afca6d")
 			(effects
 				(font
@@ -94,7 +94,7 @@
 			)
 		)
 		(pin "I2S0_SDI0" output
-			(at 330.2 243.84 0)
+			(at 279.4 248.92 0)
 			(uuid "6da5cc1b-6873-4987-9435-4a037c78ccfa")
 			(effects
 				(font
@@ -104,7 +104,7 @@
 			)
 		)
 		(pin "I2S0_SDO0" input
-			(at 330.2 246.38 0)
+			(at 279.4 251.46 0)
 			(uuid "f1e7d7de-df4a-47ba-b3ee-89f21837f5bc")
 			(effects
 				(font
@@ -114,7 +114,7 @@
 			)
 		)
 		(pin "SARADC_VIN3_HP_HOOK" output
-			(at 330.2 248.92 0)
+			(at 279.4 254 0)
 			(uuid "de132376-db32-405c-9f48-237e6c0d7def")
 			(effects
 				(font
@@ -208,7 +208,7 @@
 		)
 	)
 	(sheet
-		(at 254 101.6)
+		(at 203.2 106.68)
 		(size 25.4 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -224,7 +224,7 @@
 		)
 		(uuid "1e402646-4490-4d77-a051-0419f2cf8b77")
 		(property "Sheetname" "HDMI2.0 RX"
-			(at 254 100.8884 0)
+			(at 203.2 105.9684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -235,7 +235,7 @@
 			)
 		)
 		(property "Sheetfile" "hdmi20-rx.kicad_sch"
-			(at 254 127.5846 0)
+			(at 203.2 132.6646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -246,7 +246,7 @@
 			)
 		)
 		(pin "HDMIIRX_DET_L" output
-			(at 279.4 104.14 0)
+			(at 228.6 109.22 0)
 			(uuid "c985c84a-f8a9-487f-a9c3-86e97ca2d1d9")
 			(effects
 				(font
@@ -256,7 +256,7 @@
 			)
 		)
 		(pin "HDMIIRX_HPDOUT_H" input
-			(at 279.4 106.68 0)
+			(at 228.6 111.76 0)
 			(uuid "b4263dde-510f-470a-becd-82d6b9664988")
 			(effects
 				(font
@@ -266,7 +266,7 @@
 			)
 		)
 		(pin "HDMI_RX_CEC" output
-			(at 279.4 109.22 0)
+			(at 228.6 114.3 0)
 			(uuid "bbdc0a20-a08a-4006-8e72-600a561101e8")
 			(effects
 				(font
@@ -276,7 +276,7 @@
 			)
 		)
 		(pin "HDMI_RX_SCL_M1" output
-			(at 279.4 111.76 0)
+			(at 228.6 116.84 0)
 			(uuid "08351593-e595-459c-ae03-4333b8487399")
 			(effects
 				(font
@@ -286,7 +286,7 @@
 			)
 		)
 		(pin "HDMI_RX_SDA_M1" bidirectional
-			(at 279.4 114.3 0)
+			(at 228.6 119.38 0)
 			(uuid "515a48b1-91c3-4e8c-9d32-c6373c2474ea")
 			(effects
 				(font
@@ -296,7 +296,7 @@
 			)
 		)
 		(pin "{HDMI_RX}" bidirectional
-			(at 279.4 116.84 0)
+			(at 228.6 121.92 0)
 			(uuid "afa71b6e-936d-49ec-8cdd-a028612a1ef5")
 			(effects
 				(font
@@ -309,6 +309,112 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
 					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 386.08 24.13)
+		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "21e4c856-f7c1-4510-80ca-1720aa21ea1e")
+		(property "Sheetname" "PCIe to RJ45"
+			(at 386.08 23.4184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcie_to_rj45.kicad_sch"
+			(at 386.08 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PCIE_PERST_L" input
+			(at 424.18 26.67 0)
+			(uuid "9d2709fa-a8b0-4842-a0a7-97e27de616c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POW_EXT_SWR/ENSWREG" input
+			(at 424.18 29.21 0)
+			(uuid "62d475ea-d173-4e96-8263-b441ad48af24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POW_EXT_SWR{slash}ENSWREG" input
+			(at 424.18 31.75 0)
+			(uuid "f9c55b3e-9da1-4d87-8012-ac453918ec78")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{PCIE20_0}" bidirectional
+			(at 424.18 34.29 0)
+			(uuid "237911f0-6d66-418a-98ed-4ccac57b9d53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE20_1_2_CLKREQ_M1_L}" input
+			(at 424.18 36.83 0)
+			(uuid "711996fe-569e-4270-92e3-fdbef362ff81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE20_1_2_WAKE_M1_L}" input
+			(at 424.18 39.37 0)
+			(uuid "104e7960-705b-435b-8c3b-cf81e7df0480")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
+					(page "23")
 				)
 			)
 		)
@@ -700,8 +806,8 @@
 		)
 	)
 	(sheet
-		(at 330.2 25.4)
-		(size 25.4 12.7)
+		(at 279.4 30.48)
+		(size 12.7 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -716,7 +822,7 @@
 		)
 		(uuid "35c2e7a2-0ff4-411e-8940-5ae94e1bc54d")
 		(property "Sheetname" "Micro SD Card"
-			(at 330.2 24.6884 0)
+			(at 279.4 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -727,7 +833,7 @@
 			)
 		)
 		(property "Sheetfile" "usdcard.kicad_sch"
-			(at 330.2 38.6846 0)
+			(at 279.4 43.7646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -737,9 +843,9 @@
 				(justify left top)
 			)
 		)
-		(pin "SDMMC_DET_L" input
-			(at 330.2 27.94 180)
-			(uuid "1ec35e5e-0d2b-4c13-a095-5ee70fd45dfd")
+		(pin "{SDMMC}" bidirectional
+			(at 279.4 35.56 180)
+			(uuid "737f319f-fc14-4b8c-b82a-3d2bad178463")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -747,9 +853,9 @@
 				(justify left)
 			)
 		)
-		(pin "{SDMMC}" bidirectional
-			(at 330.2 30.48 180)
-			(uuid "737f319f-fc14-4b8c-b82a-3d2bad178463")
+		(pin "~{SDMMC_DET}" input
+			(at 279.4 33.02 180)
+			(uuid "5178e8ea-1ef7-479f-812f-9c4585a7059a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -812,7 +918,7 @@
 		)
 	)
 	(sheet
-		(at 254 152.4)
+		(at 203.2 157.48)
 		(size 25.4 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -828,7 +934,7 @@
 		)
 		(uuid "4a7e9b37-56f7-43b4-8197-846e07ec544e")
 		(property "Sheetname" "Camera MIPI CSI"
-			(at 254 151.6884 0)
+			(at 203.2 156.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -839,7 +945,7 @@
 			)
 		)
 		(property "Sheetfile" "camera_mipi_csi.kicad_sch"
-			(at 254 203.7846 0)
+			(at 203.2 208.8646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -850,7 +956,7 @@
 			)
 		)
 		(pin "CAM2_RST_L" input
-			(at 279.4 154.94 0)
+			(at 228.6 160.02 0)
 			(uuid "22593089-cc7a-480f-89bd-ea2bd292c5ab")
 			(effects
 				(font
@@ -860,7 +966,7 @@
 			)
 		)
 		(pin "CM_RST_L" output
-			(at 279.4 157.48 0)
+			(at 228.6 162.56 0)
 			(uuid "f8f7daa6-29d7-475f-a004-cb299b8ce97b")
 			(effects
 				(font
@@ -870,7 +976,7 @@
 			)
 		)
 		(pin "CM_RST_L_1" input
-			(at 279.4 160.02 0)
+			(at 228.6 165.1 0)
 			(uuid "f304c9af-7252-4349-81c6-c3f6f37da8e9")
 			(effects
 				(font
@@ -880,7 +986,7 @@
 			)
 		)
 		(pin "MIPI_CAM1_CLKOUT" input
-			(at 279.4 162.56 0)
+			(at 228.6 167.64 0)
 			(uuid "728a27ec-4f10-4e73-9655-29a733369454")
 			(effects
 				(font
@@ -890,7 +996,7 @@
 			)
 		)
 		(pin "MIPI_CAM2_CLKOUT" input
-			(at 279.4 165.1 0)
+			(at 228.6 170.18 0)
 			(uuid "912f72e8-233a-4404-b3f0-c7f866269371")
 			(effects
 				(font
@@ -900,7 +1006,7 @@
 			)
 		)
 		(pin "MIPI_CAM3_CLKOUT" input
-			(at 279.4 167.64 0)
+			(at 228.6 172.72 0)
 			(uuid "83f4c246-c69f-47b5-a48c-f9567116de26")
 			(effects
 				(font
@@ -910,7 +1016,7 @@
 			)
 		)
 		(pin "MIPI_CAM4_CLKOUT" input
-			(at 279.4 170.18 0)
+			(at 228.6 175.26 0)
 			(uuid "2b41113f-2dc0-442a-8c2a-e7e5314e9ca0")
 			(effects
 				(font
@@ -920,7 +1026,7 @@
 			)
 		)
 		(pin "MIPI_CSI0_PDN0_H" input
-			(at 279.4 172.72 0)
+			(at 228.6 177.8 0)
 			(uuid "4c3c4f87-1dc2-4158-93b3-8f7ffac52498")
 			(effects
 				(font
@@ -930,7 +1036,7 @@
 			)
 		)
 		(pin "MIPI_CSI0_PDN1_H" output
-			(at 279.4 175.26 0)
+			(at 228.6 180.34 0)
 			(uuid "34b604a1-53b5-467b-9e2c-da8ed21d8c75")
 			(effects
 				(font
@@ -940,7 +1046,7 @@
 			)
 		)
 		(pin "MIPI_CSI1_PDN2_H" input
-			(at 279.4 177.8 0)
+			(at 228.6 182.88 0)
 			(uuid "d10a0f06-8e2b-4321-8696-7ea6a952828e")
 			(effects
 				(font
@@ -950,7 +1056,7 @@
 			)
 		)
 		(pin "MIPI_CSI1_PDN4_H" output
-			(at 279.4 180.34 0)
+			(at 228.6 185.42 0)
 			(uuid "2f01296f-d083-4f27-9a8a-b1f82251a62b")
 			(effects
 				(font
@@ -960,7 +1066,7 @@
 			)
 		)
 		(pin "{I2C3_M0_MIPI}" bidirectional
-			(at 279.4 182.88 0)
+			(at 228.6 187.96 0)
 			(uuid "1fcf0209-0e3f-44c4-ab79-f43720d3af1e")
 			(effects
 				(font
@@ -970,7 +1076,7 @@
 			)
 		)
 		(pin "{I2C4}" bidirectional
-			(at 279.4 185.42 0)
+			(at 228.6 190.5 0)
 			(uuid "478f3e9b-87ab-4a35-b55a-f93879759b1e")
 			(effects
 				(font
@@ -980,7 +1086,7 @@
 			)
 		)
 		(pin "{MIPI_CSI0}" output
-			(at 279.4 187.96 0)
+			(at 228.6 193.04 0)
 			(uuid "5b4ec756-438e-44e0-a7c8-6cf24efe36d9")
 			(effects
 				(font
@@ -990,7 +1096,7 @@
 			)
 		)
 		(pin "{MIPI_CSI1}" output
-			(at 279.4 190.5 0)
+			(at 228.6 195.58 0)
 			(uuid "d5199bad-2056-4d93-b40d-9894d509d98c")
 			(effects
 				(font
@@ -1790,7 +1896,7 @@
 		)
 	)
 	(sheet
-		(at 254 342.9)
+		(at 203.2 347.98)
 		(size 50.8 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1806,7 +1912,7 @@
 		)
 		(uuid "6e01cad9-b3c3-4479-beb3-f17201fe6c1e")
 		(property "Sheetname" "PCIe WIFI"
-			(at 254 342.1884 0)
+			(at 203.2 347.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1817,7 +1923,7 @@
 			)
 		)
 		(property "Sheetfile" "pcie_wifi.kicad_sch"
-			(at 254 381.5846 0)
+			(at 203.2 386.6646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1828,7 +1934,7 @@
 			)
 		)
 		(pin "BT_ANT" bidirectional
-			(at 254 345.44 180)
+			(at 203.2 350.52 180)
 			(uuid "0dd63755-bc87-4864-8116-d968e6b42e9b")
 			(effects
 				(font
@@ -1838,7 +1944,7 @@
 			)
 		)
 		(pin "BT_HOST_WAKE" bidirectional
-			(at 254 347.98 180)
+			(at 203.2 353.06 180)
 			(uuid "613bea33-6805-4a05-a6f5-4165a6dc8ee3")
 			(effects
 				(font
@@ -1848,7 +1954,7 @@
 			)
 		)
 		(pin "BT_PCM_CLK" bidirectional
-			(at 254 350.52 180)
+			(at 203.2 355.6 180)
 			(uuid "04186db9-304f-46ff-90f3-6e89d25a6955")
 			(effects
 				(font
@@ -1858,7 +1964,7 @@
 			)
 		)
 		(pin "BT_PCM_IN" bidirectional
-			(at 254 353.06 180)
+			(at 203.2 358.14 180)
 			(uuid "960c9d6a-566b-43e2-b6e8-27ee127d11c2")
 			(effects
 				(font
@@ -1868,7 +1974,7 @@
 			)
 		)
 		(pin "BT_PCM_OUT" bidirectional
-			(at 254 355.6 180)
+			(at 203.2 360.68 180)
 			(uuid "68a3dec4-7e56-46ef-9f5d-be0e60cf10b6")
 			(effects
 				(font
@@ -1878,7 +1984,7 @@
 			)
 		)
 		(pin "BT_PCM_SYNC" bidirectional
-			(at 254 358.14 180)
+			(at 203.2 363.22 180)
 			(uuid "0432b2e9-087a-4d09-b739-a97dad020b32")
 			(effects
 				(font
@@ -1888,7 +1994,7 @@
 			)
 		)
 		(pin "BT_REG_ON" bidirectional
-			(at 254 360.68 180)
+			(at 203.2 365.76 180)
 			(uuid "3590ffed-7ea0-4865-abb4-063522806bd8")
 			(effects
 				(font
@@ -1898,7 +2004,7 @@
 			)
 		)
 		(pin "BT_UART_CTS_N" bidirectional
-			(at 254 363.22 180)
+			(at 203.2 368.3 180)
 			(uuid "12ba657f-fb09-40a4-a20c-08ca37c182e8")
 			(effects
 				(font
@@ -1908,7 +2014,7 @@
 			)
 		)
 		(pin "BT_UART_RTS_N" bidirectional
-			(at 254 365.76 180)
+			(at 203.2 370.84 180)
 			(uuid "7f86d35e-3e9d-4a47-8a2e-51105486ee7e")
 			(effects
 				(font
@@ -1918,7 +2024,7 @@
 			)
 		)
 		(pin "BT_UART_RXD" bidirectional
-			(at 254 368.3 180)
+			(at 203.2 373.38 180)
 			(uuid "c562e698-f4e7-4333-8813-3967a69c1247")
 			(effects
 				(font
@@ -1928,7 +2034,7 @@
 			)
 		)
 		(pin "BT_UART_TXD" bidirectional
-			(at 254 370.84 180)
+			(at 203.2 375.92 180)
 			(uuid "89fcdbfc-7523-4707-8e09-7a0ecb46b37f")
 			(effects
 				(font
@@ -1938,7 +2044,7 @@
 			)
 		)
 		(pin "BT_WAKE" bidirectional
-			(at 254 373.38 180)
+			(at 203.2 378.46 180)
 			(uuid "112239ee-b505-4a1d-ae71-e03ea19dc57d")
 			(effects
 				(font
@@ -1948,7 +2054,7 @@
 			)
 		)
 		(pin "EKEY_EN" input
-			(at 304.8 373.38 0)
+			(at 254 378.46 0)
 			(uuid "a05f98e7-d83a-4680-8306-25e41c28f6e3")
 			(effects
 				(font
@@ -1958,7 +2064,7 @@
 			)
 		)
 		(pin "HALOW_ANT" bidirectional
-			(at 304.8 345.44 0)
+			(at 254 350.52 0)
 			(uuid "b15aaf68-ba2b-43cd-8372-df4e39c6cfb1")
 			(effects
 				(font
@@ -1968,7 +2074,7 @@
 			)
 		)
 		(pin "HALOW_BUSY" output
-			(at 304.8 347.98 0)
+			(at 254 353.06 0)
 			(uuid "94f19943-469a-4b1f-ae6e-506e16035131")
 			(effects
 				(font
@@ -1978,7 +2084,7 @@
 			)
 		)
 		(pin "HALOW_SDIO" bidirectional
-			(at 304.8 350.52 0)
+			(at 254 355.6 0)
 			(uuid "9fa447af-45dc-4a78-8742-a09fe3589e16")
 			(effects
 				(font
@@ -1988,7 +2094,7 @@
 			)
 		)
 		(pin "HALOW_WAKEUP_IN" input
-			(at 304.8 353.06 0)
+			(at 254 358.14 0)
 			(uuid "5a3193b2-1ef0-447a-bac4-65f1fdcbb5d5")
 			(effects
 				(font
@@ -1998,7 +2104,7 @@
 			)
 		)
 		(pin "WIFI_ANT_AUX" bidirectional
-			(at 304.8 363.22 0)
+			(at 254 368.3 0)
 			(uuid "22787710-196f-4bea-8d84-d2928a1ceff3")
 			(effects
 				(font
@@ -2008,7 +2114,7 @@
 			)
 		)
 		(pin "WIFI_ANT_MAIN" bidirectional
-			(at 304.8 365.76 0)
+			(at 254 370.84 0)
 			(uuid "9b185a38-36ab-4a6d-86c7-a92cbcc6b77b")
 			(effects
 				(font
@@ -2018,7 +2124,7 @@
 			)
 		)
 		(pin "WIFI_HOST_WAKE" input
-			(at 304.8 368.3 0)
+			(at 254 373.38 0)
 			(uuid "884f7faf-f276-47bb-974a-4f45019d966f")
 			(effects
 				(font
@@ -2028,7 +2134,7 @@
 			)
 		)
 		(pin "WIFI_REG_ON" input
-			(at 304.8 370.84 0)
+			(at 254 375.92 0)
 			(uuid "e5241e6c-fa6e-4081-bb8b-f66f666b3a39")
 			(effects
 				(font
@@ -2038,7 +2144,7 @@
 			)
 		)
 		(pin "{PCIE20_1}" bidirectional
-			(at 304.8 375.92 0)
+			(at 254 381 0)
 			(uuid "8a0948b1-c622-46a3-9d23-0909cfc116a5")
 			(effects
 				(font
@@ -2048,7 +2154,7 @@
 			)
 		)
 		(pin "~{HALOW_RESET}" input
-			(at 304.8 355.6 0)
+			(at 254 360.68 0)
 			(uuid "7200ca3c-2177-4edf-a0b2-f5db26a963b5")
 			(effects
 				(font
@@ -2058,7 +2164,7 @@
 			)
 		)
 		(pin "~{PCIE30x1_0_CLKREQ_M1_L}" input
-			(at 254 378.46 180)
+			(at 203.2 383.54 180)
 			(uuid "e76d8e8d-c09e-4d97-bda1-ad16159d88eb")
 			(effects
 				(font
@@ -2068,7 +2174,7 @@
 			)
 		)
 		(pin "~{PCIE30x1_0_PERST_M1_L}" output
-			(at 254 375.92 180)
+			(at 203.2 381 180)
 			(uuid "88f9bd05-134d-4a5f-8afa-548505854403")
 			(effects
 				(font
@@ -2078,7 +2184,7 @@
 			)
 		)
 		(pin "~{PCIE30x1_0_WAKE_M1_L}" input
-			(at 304.8 378.46 0)
+			(at 254 383.54 0)
 			(uuid "918ec364-d256-49ce-8a28-f354e12b1c89")
 			(effects
 				(font
@@ -2934,7 +3040,7 @@
 		)
 	)
 	(sheet
-		(at 292.1 101.6)
+		(at 241.3 106.68)
 		(size 50.8 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2950,7 +3056,7 @@
 		)
 		(uuid "81c01b19-66fb-4631-b807-32cc36a1f62f")
 		(property "Sheetname" "HDMI2.1 TX"
-			(at 292.1 100.8884 0)
+			(at 241.3 105.9684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2961,7 +3067,7 @@
 			)
 		)
 		(property "Sheetfile" "hdmi21-tx.kicad_sch"
-			(at 292.1 127.5846 0)
+			(at 241.3 132.6646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2972,7 +3078,7 @@
 			)
 		)
 		(pin "HDMI0_TX_ON_H" input
-			(at 292.1 104.14 180)
+			(at 241.3 109.22 180)
 			(uuid "8eb857a8-6c44-4f09-8380-0b6cf31b49e1")
 			(effects
 				(font
@@ -2982,7 +3088,7 @@
 			)
 		)
 		(pin "HDMI1_TX_ON_H" input
-			(at 342.9 104.14 0)
+			(at 292.1 109.22 0)
 			(uuid "deeaec7a-65dd-4fa0-9cbe-1461af1b80db")
 			(effects
 				(font
@@ -2992,7 +3098,7 @@
 			)
 		)
 		(pin "HDMITX0_CEC_M" input
-			(at 292.1 106.68 180)
+			(at 241.3 111.76 180)
 			(uuid "2ce36656-0d6e-448f-94ce-81f090ef094f")
 			(effects
 				(font
@@ -3002,7 +3108,7 @@
 			)
 		)
 		(pin "HDMITX0_HPDIN_M1" output
-			(at 292.1 109.22 180)
+			(at 241.3 114.3 180)
 			(uuid "f43e529c-f05f-4dce-adf7-34ea1078dc4d")
 			(effects
 				(font
@@ -3012,7 +3118,7 @@
 			)
 		)
 		(pin "HDMITX0_SCL_M0" input
-			(at 292.1 111.76 180)
+			(at 241.3 116.84 180)
 			(uuid "0cefdb38-a0b8-4753-b979-d7dfba554855")
 			(effects
 				(font
@@ -3022,7 +3128,7 @@
 			)
 		)
 		(pin "HDMITX0_SDA_M0" bidirectional
-			(at 292.1 114.3 180)
+			(at 241.3 119.38 180)
 			(uuid "39c3238a-29e0-4de9-a0c5-e0a2786b8150")
 			(effects
 				(font
@@ -3032,7 +3138,7 @@
 			)
 		)
 		(pin "HDMITX1_CEC_M" input
-			(at 342.9 106.68 0)
+			(at 292.1 111.76 0)
 			(uuid "4c4d15ed-8093-4e42-bd09-cd235d52918b")
 			(effects
 				(font
@@ -3042,7 +3148,7 @@
 			)
 		)
 		(pin "HDMITX1_HPDIN_M1" output
-			(at 342.9 109.22 0)
+			(at 292.1 114.3 0)
 			(uuid "b8540e47-bbf3-4f14-a510-b92a6277915b")
 			(effects
 				(font
@@ -3052,7 +3158,7 @@
 			)
 		)
 		(pin "HDMITX1_SCL_M0" input
-			(at 342.9 111.76 0)
+			(at 292.1 116.84 0)
 			(uuid "14a52259-fbbd-4910-8be8-649ca84a1449")
 			(effects
 				(font
@@ -3062,7 +3168,7 @@
 			)
 		)
 		(pin "HDMITX1_SDA_M0" bidirectional
-			(at 342.9 114.3 0)
+			(at 292.1 119.38 0)
 			(uuid "5fbd1457-3479-4ef6-883f-a8007011ee92")
 			(effects
 				(font
@@ -3072,7 +3178,7 @@
 			)
 		)
 		(pin "{HDMI0_TX/eDP0_TX}" input
-			(at 292.1 116.84 180)
+			(at 241.3 121.92 180)
 			(uuid "3ef892e9-9eed-411a-bb2e-e286bda5eb46")
 			(effects
 				(font
@@ -3082,7 +3188,7 @@
 			)
 		)
 		(pin "{HDMI1_TX/eDP1_TX}" input
-			(at 342.9 116.84 0)
+			(at 292.1 121.92 0)
 			(uuid "892dfefe-0fac-4248-84d2-8bcde51345bf")
 			(effects
 				(font
@@ -3100,7 +3206,7 @@
 		)
 	)
 	(sheet
-		(at 393.7 342.9)
+		(at 342.9 347.98)
 		(size 24.13 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3116,7 +3222,7 @@
 		)
 		(uuid "8e512037-48c3-442d-ace4-7e8abaff1aeb")
 		(property "Sheetname" "PCIe3.0 M Key x2"
-			(at 393.7 342.1884 0)
+			(at 342.9 347.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3127,7 +3233,7 @@
 			)
 		)
 		(property "Sheetfile" "pcie-30-mkey-x2.kicad_sch"
-			(at 393.7 368.8846 0)
+			(at 342.9 373.9646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3135,6 +3241,96 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "PCIE30x4_PWREN_H" input
+			(at 367.03 350.52 0)
+			(uuid "9d5f3fa3-c271-4541-83b4-e8c192f586ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{PCIE30_PORT0}" bidirectional
+			(at 367.03 353.06 0)
+			(uuid "a31c83f3-b98b-4ce5-a682-fb51f3e6820c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE30X2_CLKREQ_M1}" input
+			(at 367.03 358.14 0)
+			(uuid "b56d4ac7-724b-41d4-94db-ad4969872b79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE30X2_PERST_M1}" input
+			(at 367.03 360.68 0)
+			(uuid "6fe19ffa-5d30-458d-8d49-eea04967f897")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE30X2_WAKE_M1}" input
+			(at 367.03 363.22 0)
+			(uuid "81002156-223b-4c17-9a3d-af53feb43e7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE30X4_CLKREQ_M1_L}" input
+			(at 367.03 365.76 0)
+			(uuid "9ea47c36-cbe6-47f3-8831-2cdcfc001ac7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE30X4_PERST_M1_L}" input
+			(at 367.03 368.3 0)
+			(uuid "0b34079a-3bb1-441f-84d2-d7371d501103")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIE30X4_WAKE_M1_L}" input
+			(at 367.03 370.84 0)
+			(uuid "077a976e-7b86-44a3-a945-03f2fde80e52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{PCIE30_PORT1}" bidirectional
+			(at 367.03 355.6 0)
+			(uuid "ea6e32f0-4e6b-4162-b02f-d943d60a557c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -3146,7 +3342,7 @@
 		)
 	)
 	(sheet
-		(at 330.2 342.9)
+		(at 279.4 347.98)
 		(size 38.1 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3162,7 +3358,7 @@
 		)
 		(uuid "8e96eb0a-d614-4b4f-8f84-da3b59c6e019")
 		(property "Sheetname" "m.2 B-Key 4G"
-			(at 330.2 342.1884 0)
+			(at 279.4 347.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3173,7 +3369,7 @@
 			)
 		)
 		(property "Sheetfile" "m2_bkey_4g.kicad_sch"
-			(at 330.2 368.8846 0)
+			(at 279.4 373.9646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3184,7 +3380,7 @@
 			)
 		)
 		(pin "4G_DISABLE" input
-			(at 330.2 345.44 180)
+			(at 279.4 350.52 180)
 			(uuid "35260bbb-34c5-4cdd-867b-60d08b692bc2")
 			(effects
 				(font
@@ -3194,7 +3390,7 @@
 			)
 		)
 		(pin "4G_PWREN" input
-			(at 330.2 347.98 180)
+			(at 279.4 353.06 180)
 			(uuid "3a6777ec-e907-4210-81b5-8548bd99c350")
 			(effects
 				(font
@@ -3204,7 +3400,7 @@
 			)
 		)
 		(pin "4G_RESET" input
-			(at 330.2 350.52 180)
+			(at 279.4 355.6 180)
 			(uuid "a8396ae6-4d20-4da6-a53b-01b7d5f5720a")
 			(effects
 				(font
@@ -3214,7 +3410,7 @@
 			)
 		)
 		(pin "4G_WAKE_ON_HOST" input
-			(at 330.2 360.68 180)
+			(at 279.4 365.76 180)
 			(uuid "0574634b-6483-483e-bca8-18c58f9d32c2")
 			(effects
 				(font
@@ -3224,7 +3420,7 @@
 			)
 		)
 		(pin "DEVSLP" input
-			(at 368.3 345.44 0)
+			(at 317.5 350.52 0)
 			(uuid "b5d9d1d9-61d1-4163-a497-4dcf84928d7b")
 			(effects
 				(font
@@ -3234,7 +3430,7 @@
 			)
 		)
 		(pin "EKEY_EN" input
-			(at 368.3 347.98 0)
+			(at 317.5 353.06 0)
 			(uuid "3029c0aa-8a47-4b71-9488-040811f58d20")
 			(effects
 				(font
@@ -3244,7 +3440,7 @@
 			)
 		)
 		(pin "I2S2_LRCK_M0_BT" input
-			(at 368.3 350.52 0)
+			(at 317.5 355.6 0)
 			(uuid "cf533cf3-de88-4128-a388-8f138c0e2aad")
 			(effects
 				(font
@@ -3254,7 +3450,7 @@
 			)
 		)
 		(pin "I2S2_SCLK_M0_BT" input
-			(at 368.3 353.06 0)
+			(at 317.5 358.14 0)
 			(uuid "a2e4b8aa-42d7-4447-8164-09760c18620a")
 			(effects
 				(font
@@ -3264,7 +3460,7 @@
 			)
 		)
 		(pin "I2S2_SDI_M0_BT" input
-			(at 368.3 355.6 0)
+			(at 317.5 360.68 0)
 			(uuid "76ed1ffd-df7d-41ec-8ad9-de017755cdbd")
 			(effects
 				(font
@@ -3274,7 +3470,7 @@
 			)
 		)
 		(pin "I2S2_SDO_M0_BT" input
-			(at 368.3 358.14 0)
+			(at 317.5 363.22 0)
 			(uuid "7b178e99-7212-4d14-b1d9-95045290af8b")
 			(effects
 				(font
@@ -3284,7 +3480,7 @@
 			)
 		)
 		(pin "USB4_D+" input
-			(at 330.2 353.06 180)
+			(at 279.4 358.14 180)
 			(uuid "8830dce5-f62c-40af-a240-0577d5d140ec")
 			(effects
 				(font
@@ -3294,7 +3490,7 @@
 			)
 		)
 		(pin "USB4_D-" input
-			(at 330.2 355.6 180)
+			(at 279.4 360.68 180)
 			(uuid "f68f1611-7b1d-436e-ab95-74b9f21b8614")
 			(effects
 				(font
@@ -3304,7 +3500,7 @@
 			)
 		)
 		(pin "W_DISABLE2" input
-			(at 330.2 358.14 180)
+			(at 279.4 363.22 180)
 			(uuid "b57eb021-6ca1-4155-ac90-a7580ffbce2c")
 			(effects
 				(font
@@ -3383,6 +3579,112 @@
 			(project "RK3588"
 				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
 					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 431.8 76.2)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a7c4e70b-6530-414c-a4f9-b19afcc76086")
+		(property "Sheetname" "USB2HUB"
+			(at 431.8 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb2hub.kicad_sch"
+			(at 431.8 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "XRSTJ" input
+			(at 457.2 78.74 0)
+			(uuid "eaa43d7a-e8ea-4486-b9f5-c56c588f21a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB1}" bidirectional
+			(at 457.2 81.28 0)
+			(uuid "7d69d6de-9d71-4b5e-b7eb-dec68551dd20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB2}" bidirectional
+			(at 457.2 83.82 0)
+			(uuid "573360a2-2229-46c5-a6ac-72941bce471a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB3}" bidirectional
+			(at 457.2 86.36 0)
+			(uuid "f3ee134a-d416-4750-815f-9ff93ded063e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB4}" bidirectional
+			(at 457.2 88.9 0)
+			(uuid "f051ae8a-9962-4136-bd34-337a0c73588a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB20_HOST0}" bidirectional
+			(at 457.2 91.44 0)
+			(uuid "31e7e81d-d461-4911-82a7-3ecb700c14cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
+					(page "25")
 				)
 			)
 		)
@@ -3494,7 +3796,7 @@
 		)
 	)
 	(sheet
-		(at 254 25.4)
+		(at 203.2 30.48)
 		(size 50.8 52.07)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3510,7 +3812,7 @@
 		)
 		(uuid "c229bcd3-e780-49f8-9d65-882af2c8f473")
 		(property "Sheetname" "LPDDR5X"
-			(at 254 24.6884 0)
+			(at 203.2 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3521,7 +3823,7 @@
 			)
 		)
 		(property "Sheetfile" "lpddr5x.kicad_sch"
-			(at 254 78.0546 0)
+			(at 203.2 83.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3532,7 +3834,7 @@
 			)
 		)
 		(pin "DDR_CH0_A_RESET" output
-			(at 254 27.94 180)
+			(at 203.2 33.02 180)
 			(uuid "2850af41-043f-40f6-9bb3-cae2a1b248b0")
 			(effects
 				(font
@@ -3542,7 +3844,7 @@
 			)
 		)
 		(pin "DDR_CH1_C_RESET" output
-			(at 304.8 27.94 0)
+			(at 254 33.02 0)
 			(uuid "69ef447e-072c-4449-91cd-3ae39807ee0a")
 			(effects
 				(font
@@ -3552,7 +3854,7 @@
 			)
 		)
 		(pin "{DDR_CH0_A_A}" bidirectional
-			(at 254 30.48 180)
+			(at 203.2 35.56 180)
 			(uuid "f448e7b9-e316-4e9b-8c82-b99586176912")
 			(effects
 				(font
@@ -3562,7 +3864,7 @@
 			)
 		)
 		(pin "{DDR_CH0_A_CK}" output
-			(at 254 33.02 180)
+			(at 203.2 38.1 180)
 			(uuid "d52684fa-cadf-4848-a20d-c8f5de42f589")
 			(effects
 				(font
@@ -3572,7 +3874,7 @@
 			)
 		)
 		(pin "{DDR_CH0_A_CS}" output
-			(at 254 35.56 180)
+			(at 203.2 40.64 180)
 			(uuid "6813499b-14b5-4713-a963-16266189e20d")
 			(effects
 				(font
@@ -3582,7 +3884,7 @@
 			)
 		)
 		(pin "{DDR_CH0_A_DM}" output
-			(at 254 38.1 180)
+			(at 203.2 43.18 180)
 			(uuid "42076ea4-6c6c-4e4d-a579-6ac2a4f8c7c1")
 			(effects
 				(font
@@ -3592,7 +3894,7 @@
 			)
 		)
 		(pin "{DDR_CH0_A_DQS}" bidirectional
-			(at 254 40.64 180)
+			(at 203.2 45.72 180)
 			(uuid "b2bbbb97-7bec-4c5b-9b27-bf4a915f5127")
 			(effects
 				(font
@@ -3602,7 +3904,7 @@
 			)
 		)
 		(pin "{DDR_CH0_A_DQ}" bidirectional
-			(at 254 43.18 180)
+			(at 203.2 48.26 180)
 			(uuid "9c6f9531-7925-40e8-8107-44aebd63f33c")
 			(effects
 				(font
@@ -3612,7 +3914,7 @@
 			)
 		)
 		(pin "{DDR_CH0_A_WCK}" output
-			(at 254 45.72 180)
+			(at 203.2 50.8 180)
 			(uuid "d4072ef9-57fa-403c-a9c3-8bbb76597d88")
 			(effects
 				(font
@@ -3622,7 +3924,7 @@
 			)
 		)
 		(pin "{DDR_CH0_B_A}" bidirectional
-			(at 254 55.88 180)
+			(at 203.2 60.96 180)
 			(uuid "6f8953ed-b225-4cf1-b768-3f8686f9a0e3")
 			(effects
 				(font
@@ -3632,7 +3934,7 @@
 			)
 		)
 		(pin "{DDR_CH0_B_CK}" output
-			(at 254 58.42 180)
+			(at 203.2 63.5 180)
 			(uuid "65203a5d-cb74-44b3-b93b-6deff120f8c8")
 			(effects
 				(font
@@ -3642,7 +3944,7 @@
 			)
 		)
 		(pin "{DDR_CH0_B_CS}" output
-			(at 254 60.96 180)
+			(at 203.2 66.04 180)
 			(uuid "f09341ad-b162-4324-8d83-07471970eb5c")
 			(effects
 				(font
@@ -3652,7 +3954,7 @@
 			)
 		)
 		(pin "{DDR_CH0_B_DM}" output
-			(at 254 63.5 180)
+			(at 203.2 68.58 180)
 			(uuid "ec9ce105-beed-4e91-a067-7808949cdae5")
 			(effects
 				(font
@@ -3662,7 +3964,7 @@
 			)
 		)
 		(pin "{DDR_CH0_B_DQS}" bidirectional
-			(at 254 66.04 180)
+			(at 203.2 71.12 180)
 			(uuid "e054efd8-af9c-486e-b99d-1aa84569c3e6")
 			(effects
 				(font
@@ -3672,7 +3974,7 @@
 			)
 		)
 		(pin "{DDR_CH0_B_DQ}" bidirectional
-			(at 254 68.58 180)
+			(at 203.2 73.66 180)
 			(uuid "8e99345b-3f40-4660-983f-feb215ba4b63")
 			(effects
 				(font
@@ -3682,7 +3984,7 @@
 			)
 		)
 		(pin "{DDR_CH0_B_WCK}" output
-			(at 254 71.12 180)
+			(at 203.2 76.2 180)
 			(uuid "24117e08-47b6-409e-a643-3b8ada1eefff")
 			(effects
 				(font
@@ -3692,7 +3994,7 @@
 			)
 		)
 		(pin "{DDR_CH1_C_A}" bidirectional
-			(at 304.8 30.48 0)
+			(at 254 35.56 0)
 			(uuid "0c3bae77-84e0-440f-9fa9-5bf0798dd95a")
 			(effects
 				(font
@@ -3702,7 +4004,7 @@
 			)
 		)
 		(pin "{DDR_CH1_C_CK}" output
-			(at 304.8 33.02 0)
+			(at 254 38.1 0)
 			(uuid "d8f86274-f929-4291-bd23-955a72fb6ed7")
 			(effects
 				(font
@@ -3712,7 +4014,7 @@
 			)
 		)
 		(pin "{DDR_CH1_C_CS}" output
-			(at 304.8 35.56 0)
+			(at 254 40.64 0)
 			(uuid "53aff73f-9e15-43b2-bcfc-cb48b3ea2926")
 			(effects
 				(font
@@ -3722,7 +4024,7 @@
 			)
 		)
 		(pin "{DDR_CH1_C_DM}" output
-			(at 304.8 38.1 0)
+			(at 254 43.18 0)
 			(uuid "ac4d84d6-d16b-45e7-9add-108a730a0b1d")
 			(effects
 				(font
@@ -3732,7 +4034,7 @@
 			)
 		)
 		(pin "{DDR_CH1_C_DQS}" bidirectional
-			(at 304.8 40.64 0)
+			(at 254 45.72 0)
 			(uuid "a0ce23df-d1a0-4f18-afbd-65e49ce8840f")
 			(effects
 				(font
@@ -3742,7 +4044,7 @@
 			)
 		)
 		(pin "{DDR_CH1_C_DQ}" bidirectional
-			(at 304.8 43.18 0)
+			(at 254 48.26 0)
 			(uuid "7b9c9acf-200d-4918-a8aa-8b360b4eeb79")
 			(effects
 				(font
@@ -3752,7 +4054,7 @@
 			)
 		)
 		(pin "{DDR_CH1_C_WCK}" output
-			(at 304.8 45.72 0)
+			(at 254 50.8 0)
 			(uuid "048fd554-0fcc-4db4-926e-08d740d4c59a")
 			(effects
 				(font
@@ -3762,7 +4064,7 @@
 			)
 		)
 		(pin "{DDR_CH1_D_A}" bidirectional
-			(at 304.8 55.88 0)
+			(at 254 60.96 0)
 			(uuid "119fb13a-71f2-41c6-987f-ef34edb12bfd")
 			(effects
 				(font
@@ -3772,7 +4074,7 @@
 			)
 		)
 		(pin "{DDR_CH1_D_CK}" output
-			(at 304.8 58.42 0)
+			(at 254 63.5 0)
 			(uuid "e039736f-be41-4588-a433-d07e19e22e78")
 			(effects
 				(font
@@ -3782,7 +4084,7 @@
 			)
 		)
 		(pin "{DDR_CH1_D_CS}" output
-			(at 304.8 60.96 0)
+			(at 254 66.04 0)
 			(uuid "f8e01611-70bd-4aa0-80f6-3ed7ef0ff5c1")
 			(effects
 				(font
@@ -3792,7 +4094,7 @@
 			)
 		)
 		(pin "{DDR_CH1_D_DM}" output
-			(at 304.8 63.5 0)
+			(at 254 68.58 0)
 			(uuid "c0e6705d-6271-4878-a4f8-7ff777598f8d")
 			(effects
 				(font
@@ -3802,7 +4104,7 @@
 			)
 		)
 		(pin "{DDR_CH1_D_DQS}" bidirectional
-			(at 304.8 66.04 0)
+			(at 254 71.12 0)
 			(uuid "db5e84e6-a3f1-4b63-97b2-380aa541f718")
 			(effects
 				(font
@@ -3812,7 +4114,7 @@
 			)
 		)
 		(pin "{DDR_CH1_D_DQ}" bidirectional
-			(at 304.8 68.58 0)
+			(at 254 73.66 0)
 			(uuid "90b731e2-0198-497f-b97c-f9d6066c6f1c")
 			(effects
 				(font
@@ -3822,7 +4124,7 @@
 			)
 		)
 		(pin "{DDR_CH1_D_WCK}" output
-			(at 304.8 71.12 0)
+			(at 254 76.2 0)
 			(uuid "3b4186c7-1bb2-4aca-9741-29565925bc11")
 			(effects
 				(font
@@ -3840,7 +4142,7 @@
 		)
 	)
 	(sheet
-		(at 254 228.6)
+		(at 203.2 233.68)
 		(size 25.4 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3856,7 +4158,7 @@
 		)
 		(uuid "cb031d2a-ef4f-4d05-b8e5-e332a8a5396c")
 		(property "Sheetname" "LCD MIPI DSI"
-			(at 254 227.8884 0)
+			(at 203.2 232.9684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3867,7 +4169,7 @@
 			)
 		)
 		(property "Sheetfile" "lcd_mipi_dsi.kicad_sch"
-			(at 254 267.2846 0)
+			(at 203.2 272.3646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3878,7 +4180,7 @@
 			)
 		)
 		(pin "GPIO0-A0" output
-			(at 279.4 231.14 0)
+			(at 228.6 236.22 0)
 			(uuid "e991bae8-7281-4111-86fb-921e1600448d")
 			(effects
 				(font
@@ -3888,7 +4190,7 @@
 			)
 		)
 		(pin "GPIO1_A3_1" input
-			(at 279.4 233.68 0)
+			(at 228.6 238.76 0)
 			(uuid "211aa1d9-f93f-4094-be89-890c0e5c8b60")
 			(effects
 				(font
@@ -3898,7 +4200,7 @@
 			)
 		)
 		(pin "I2C6_SCL_M0" input
-			(at 279.4 236.22 0)
+			(at 228.6 241.3 0)
 			(uuid "716d90d5-e228-40bd-a4f4-4835e863aeae")
 			(effects
 				(font
@@ -3908,7 +4210,7 @@
 			)
 		)
 		(pin "I2C6_SDA_M0" input
-			(at 279.4 238.76 0)
+			(at 228.6 243.84 0)
 			(uuid "78ad4a25-8287-40d2-a15a-dda0a2572fc3")
 			(effects
 				(font
@@ -3918,7 +4220,7 @@
 			)
 		)
 		(pin "LCD_light_EN" input
-			(at 279.4 241.3 0)
+			(at 228.6 246.38 0)
 			(uuid "07ba8bfb-8afd-4f26-9fff-1b76ab0f7cde")
 			(effects
 				(font
@@ -3928,7 +4230,7 @@
 			)
 		)
 		(pin "LCD_PWM" input
-			(at 279.4 243.84 0)
+			(at 228.6 248.92 0)
 			(uuid "7c89298b-6673-43d1-a59d-65d864acfd57")
 			(effects
 				(font
@@ -3938,7 +4240,7 @@
 			)
 		)
 		(pin "LCD_RESET" output
-			(at 279.4 246.38 0)
+			(at 228.6 251.46 0)
 			(uuid "7a503dbe-358a-4298-b40f-5d0ea73f2c02")
 			(effects
 				(font
@@ -3948,7 +4250,7 @@
 			)
 		)
 		(pin "TP_INT_L" input
-			(at 279.4 248.92 0)
+			(at 228.6 254 0)
 			(uuid "572c918a-6db9-4561-9dd3-59a296b1bdb4")
 			(effects
 				(font
@@ -3958,7 +4260,7 @@
 			)
 		)
 		(pin "TP_INT_LCD" input
-			(at 279.4 251.46 0)
+			(at 228.6 256.54 0)
 			(uuid "7936a415-99dd-401a-9ff7-25431350047c")
 			(effects
 				(font
@@ -3968,7 +4270,7 @@
 			)
 		)
 		(pin "TP_RST_L" input
-			(at 279.4 254 0)
+			(at 228.6 259.08 0)
 			(uuid "f343daa7-7d50-4db3-af7d-e7c281b15178")
 			(effects
 				(font
@@ -3978,7 +4280,7 @@
 			)
 		)
 		(pin "TP_RST_LCD" input
-			(at 279.4 256.54 0)
+			(at 228.6 261.62 0)
 			(uuid "b7679b79-48ae-44e7-9263-2a5c1be39030")
 			(effects
 				(font
@@ -3988,7 +4290,7 @@
 			)
 		)
 		(pin "TP_SCL_LCD" input
-			(at 279.4 259.08 0)
+			(at 228.6 264.16 0)
 			(uuid "ac5c8f18-0043-4d48-b03e-2253ca005c43")
 			(effects
 				(font
@@ -3998,7 +4300,7 @@
 			)
 		)
 		(pin "TP_SDA_LCD" input
-			(at 279.4 261.62 0)
+			(at 228.6 266.7 0)
 			(uuid "3724c3ec-7148-4e71-9070-7113061abf3a")
 			(effects
 				(font
@@ -4008,7 +4310,7 @@
 			)
 		)
 		(pin "{MIPI_DPHY1_TX}" input
-			(at 279.4 264.16 0)
+			(at 228.6 269.24 0)
 			(uuid "e17dd9cf-6053-4d5f-b36e-2713196e07ec")
 			(effects
 				(font
@@ -4026,7 +4328,239 @@
 		)
 	)
 	(sheet
-		(at 254 292.1)
+		(at 482.6 76.2)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cff1707d-a2a8-4b26-808d-c168d7390d38")
+		(property "Sheetname" "Type-C Port"
+			(at 482.6 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "type_c_port.kicad_sch"
+			(at 482.6 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C4_SCL-3V3" input
+			(at 508 78.74 0)
+			(uuid "7381a324-cb0a-4cdb-a265-4c1279cde028")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C4_SDA-3V3" input
+			(at 508 81.28 0)
+			(uuid "6bb4900a-e7f0-4063-814b-8632073b91c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TYPEC0_SBU1_DC" input
+			(at 508 83.82 0)
+			(uuid "ac9c3adc-49d4-4c7d-b202-3c78ac60da44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TYPEC0_SBU2_DC" input
+			(at 508 86.36 0)
+			(uuid "4186d192-85bf-4fa4-b559-7ee39cb23991")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{TYPEC0}" bidirectional
+			(at 508 88.9 0)
+			(uuid "1aadb84b-ccb3-4b21-8261-d86052b793fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{CC_INT}" input
+			(at 508 91.44 0)
+			(uuid "756f67f1-0af9-49cc-a813-44cd75302df1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
+					(page "26")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 381 76.2)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e0ca9a85-242f-408b-b1c6-e3e4e726b445")
+		(property "Sheetname" "USB3.0 Host Port"
+			(at 381 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb30_host_port.kicad_sch"
+			(at 381 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "TYPEC0_OTG_VBUSDET" output
+			(at 406.4 78.74 0)
+			(uuid "acdd2ce0-2313-4512-9f7d-470b3844de0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HOST_PWREN_H" bidirectional
+			(at 406.4 81.28 0)
+			(uuid "e683f7b5-c191-4329-a758-c4054de6e2bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{TYPEC1_OTG}" bidirectional
+			(at 406.4 83.82 0)
+			(uuid "226b80a8-44ec-4974-83f8-bd4d7b0fee6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{TYPEC1_SS}" bidirectional
+			(at 406.4 86.36 0)
+			(uuid "e61833fb-7473-4c26-b247-e1de53140dfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB1}" bidirectional
+			(at 406.4 88.9 0)
+			(uuid "89373ca5-1c32-41a3-b166-e4ec6c0f2d00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB2}" bidirectional
+			(at 406.4 91.44 0)
+			(uuid "d4ae87b7-9d45-4fa5-9952-6fb282080c10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB20_HOST1}" bidirectional
+			(at 406.4 93.98 0)
+			(uuid "8a2d187c-7fa0-446e-9e3d-9d2c5144f344")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{USB30_2}" bidirectional
+			(at 406.4 96.52 0)
+			(uuid "9c9696aa-182a-4d80-975a-b743fc80813c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RK3588"
+				(path "/ab01e590-d4f0-43e6-bf6a-2978e8600a9b"
+					(page "24")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 297.18)
 		(size 25.4 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4042,7 +4576,7 @@
 		)
 		(uuid "e3a9a6e3-bde1-465d-8796-761156427a66")
 		(property "Sheetname" "SPIe MMC Flash"
-			(at 254 291.3884 0)
+			(at 203.2 296.4684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4053,7 +4587,7 @@
 			)
 		)
 		(property "Sheetfile" "spi_emmc_flash.kicad_sch"
-			(at 254 318.0846 0)
+			(at 203.2 323.1646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4064,7 +4598,7 @@
 			)
 		)
 		(pin "FSPI-CLK" bidirectional
-			(at 279.4 294.64 0)
+			(at 228.6 299.72 0)
 			(uuid "48e48f47-43d9-4386-bd28-43f21d3137a0")
 			(effects
 				(font
@@ -4074,7 +4608,7 @@
 			)
 		)
 		(pin "FSPI-CS0" bidirectional
-			(at 279.4 297.18 0)
+			(at 228.6 302.26 0)
 			(uuid "17306acf-9fbc-409f-b92f-950ac908c73e")
 			(effects
 				(font
@@ -4084,7 +4618,7 @@
 			)
 		)
 		(pin "FSPI-D0" bidirectional
-			(at 279.4 299.72 0)
+			(at 228.6 304.8 0)
 			(uuid "13f6add5-9897-4a44-a4fe-a6dfe28f028a")
 			(effects
 				(font
@@ -4094,7 +4628,7 @@
 			)
 		)
 		(pin "FSPI-D1" bidirectional
-			(at 279.4 302.26 0)
+			(at 228.6 307.34 0)
 			(uuid "acb83c00-d574-4492-b20f-fb7672129925")
 			(effects
 				(font
@@ -4104,7 +4638,7 @@
 			)
 		)
 		(pin "FSPI-D2" bidirectional
-			(at 279.4 304.8 0)
+			(at 228.6 309.88 0)
 			(uuid "80b0df1f-454e-4f23-96a8-d6056760f357")
 			(effects
 				(font
@@ -4114,7 +4648,7 @@
 			)
 		)
 		(pin "FSPI-D3" bidirectional
-			(at 279.4 307.34 0)
+			(at 228.6 312.42 0)
 			(uuid "166fe1e6-85f2-4e62-9ea0-8e0f386b0687")
 			(effects
 				(font
@@ -4124,7 +4658,7 @@
 			)
 		)
 		(pin "{eMMC}" bidirectional
-			(at 279.4 309.88 0)
+			(at 228.6 314.96 0)
 			(uuid "5abfe449-d786-4b2e-acb7-e798fc4e1108")
 			(effects
 				(font

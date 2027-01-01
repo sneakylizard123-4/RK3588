@@ -8,4 +8,14 @@
 	(lib (name "RS70") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/RS70/RS70.pretty") (descr "Rayson RS70 eMMC 5.1 BGA-153"))
 	(lib (name "AP6275PR3") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/AP6275PR3/AP6275PR3.pretty") (options "") (descr "AMPAK AP6275PR3 WiFi/BT PCIe module (LCSC C2984106)"))
 	(lib (name "FGH100MHAAMD") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/FGH100MHAAMD/FGH100MHAAMD.pretty") (options "") (descr "Quectel FGH100MHAAMD Wi-Fi HaLow module (LCSC C53961956)"))
+
+	(lib (name "RTL8125BI-CG") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/RTL8125BI-CG/RTL8125BI-CG.pretty") (options "") (descr "Realtek RTL8125BI-CG 2.5GbE PCIe Ethernet Controller (LCSC C5155984)"))
+
+	(lib (name "BWCU00201212121M02") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/BWCU00201212121M02/BWCU00201212121M02.pretty") (options "") (descr "Chilisin Elec BWCU00201212121M02 common mode choke (LCSC C6756033)"))
+)
+	(lib (name "BWCU00201212901M02") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/BWCU00201212901M02/BWCU00201212901M02.pretty") (options "") (descr "Chilisin Elec BWCU00201212901M02 common mode choke (LCSC C5581316)"))
+
+	(lib (name "DGUK411Q211DB2A1DP2") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/DGUK411Q211DB2A1DP2/DGUK411Q211DB2A1DP2.pretty") (options "") (descr "USAKRO DGUK411Q211DB2A1DP2 2.5G PoE+ RJ45 MagJack (LCSC C19725138)"))
+
+	(lib (name "TPS259470ARPWR") (type "KiCad") (uri "/home/sneak/KicadProjects/RK3588/parts/TPS259470ARPWR/TPS259470ARPWR.pretty") (options "") (descr "TI TPS259470ARPWR eFuse (LCSC C3662799)"))
 )
